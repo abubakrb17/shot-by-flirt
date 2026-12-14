@@ -1,1250 +1,933 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="FlirtCity Photography in Lefkoşa. Explore the portrait and editorial portfolio and request a photography session on WhatsApp.">
-  <meta name="theme-color" content="#160f14">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="FlirtCity Photography in Lefkoşa. Portraits and editorial photography that capture your most radiant self — explore the portfolio and request a session via WhatsApp.">
+  <meta name="theme-color" content="#060608">
+  <meta property="og:title" content="FlirtCity Photography · Lefkoşa">
+  <meta property="og:description" content="Portraits and editorial photography in Lefkoşa that capture your most radiant self.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shotbyflirt.com/">
   <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
   <title>FlirtCity Photography · Lefkoşa</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600..800&family=DM+Sans:wght@400..700&display=swap">
-  <style>
-:root {
-  color-scheme: dark;
-  --ink: #160f14;
-  --deep: #20141b;
-  --card: #2a1922;
-  --border: #ffffff26;
-  --paper: #f9f2e9;
-  --muted: #cfbcc4;
-  --pink: #e8547a;
-  --accent: #f07a96;
-  --display: 'Bricolage Grotesque', 'Arial', sans-serif;
-  --body: 'DM Sans', system-ui, sans-serif;
-  --gutter: clamp(20px, 6vw, 96px);
-  --frame: 1320px;
-}
-*, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 82px; }
-body { margin: 0; background: var(--ink); color: var(--paper); font: 400 1rem/1.55 var(--body); }
-body:has(dialog[open]) { overflow: hidden; }
-h1, h2, h3, p, figure { margin: 0; }
-a { color: inherit; text-decoration: none; }
-img { display: block; max-width: 100%; }
-button, input, select, textarea { font: inherit; }
-button { color: inherit; cursor: pointer; }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
-.skip-link { position: fixed; z-index: 9; top: 8px; left: 8px; translate: 0 -150%; padding: 10px 16px; background: var(--paper); color: var(--ink); }
-.skip-link:focus { translate: 0; outline-color: var(--ink); }
-.site-nav { position: sticky; top: 0; z-index: 5; background: #160f14ed; backdrop-filter: blur(18px); border-bottom: 1px solid var(--border); }
-.nav-inner { max-width: calc(var(--frame) + var(--gutter) * 2); margin: auto; padding: 0 var(--gutter); min-height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-.brand { display: inline-flex; align-items: center; gap: 10px; }
-.brand img { width: 42px; height: 42px; object-fit: contain; mix-blend-mode: screen; }
-.brand span { font: 400 1.75rem/1 var(--display); }
-.nav-links, .footer-links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px clamp(14px, 2.3vw, 34px); }
-.nav-links a, .footer-links a { color: var(--muted); font-size: .875rem; }
-.nav-links a:hover, .footer-links a:hover { color: var(--paper); }
-.menu-toggle.circle-btn, .mobile-menu { display: none; }
-.btn-primary, .btn-ghost, .service-btn, .plan-cta, .form-submit, .ig-follow {
-  display: inline-flex; justify-content: center; align-items: center; gap: 12px;
-  min-height: 48px; padding: 10px 20px; border: 1px solid transparent; border-radius: 99px;
-  font-size: .9rem; font-weight: 550; line-height: 1.25; text-align: center; transition: background .2s, color .2s, border-color .2s;
-}
-.btn-primary, .form-submit { background: var(--pink); color: var(--ink); }
-.btn-primary:hover, .form-submit:hover { background: var(--accent); }
-.btn-ghost, .service-btn, .plan-cta, .ig-follow { color: var(--paper); background: transparent; border-color: var(--border); }
-.btn-ghost:hover, .service-btn:hover, .plan-cta:hover, .ig-follow:hover { border-color: var(--accent); color: var(--accent); }
-.nav-book { min-height: 42px; white-space: nowrap; }
-.eyebrow { color: var(--accent); text-transform: uppercase; font-size: .7rem; font-weight: 600; letter-spacing: .19em; }
-.hero { overflow: clip; position: relative; isolation: isolate; background: radial-gradient(ellipse at 77% 48%, #4e2738 0%, #2c1a24 36%, var(--ink) 76%); }
-.hero-inner { max-width: calc(var(--frame) + var(--gutter) * 2); min-height: min(760px, calc(100svh - 74px)); margin: auto; padding: clamp(32px, 5.3vh, 72px) var(--gutter) clamp(30px, 4.3vh, 65px); display: grid; grid-template-columns: .9fr 1fr; align-items: center; }
-.hero-copy { position: relative; z-index: 2; }
-.hero-title { margin: 17px 0 22px; font: 400 clamp(4.5rem, 9.1vw, 9.75rem)/.8 var(--display); letter-spacing: -.06em; }
-.hero-title em { color: var(--accent); font-size: .79em; font-weight: 400; }
-.hero-sub { max-width: 29ch; color: var(--muted); font-size: clamp(.95rem, 1.35vw, 1.18rem); }
-.hero-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 29px; }
-.circle-btn { width: 44px; height: 44px; display: inline-grid; place-items: center; padding: 0; border-radius: 50%; border: 1px solid var(--border); background: #160f14c4; font-size: 1.2rem; line-height: 1; }
-.circle-btn:hover { border-color: var(--accent); background: var(--card); }
-.lightbox-counter { color: var(--muted); font-size: .75rem; font-variant-numeric: tabular-nums; letter-spacing: .12em; }
-.page-section { padding: clamp(66px, 8vw, 124px) var(--gutter); }
-.section-inner { max-width: var(--frame); margin: auto; }
-.section-heading { margin-bottom: clamp(28px, 4vw, 54px); }
-.section-title { margin-top: 8px; font: 400 clamp(3.5rem, 7vw, 7rem)/.92 var(--display); letter-spacing: -.04em; }
-.section-title em { font-weight: 400; color: var(--accent); }
-.section-heading p, .booking-info p { color: var(--muted); max-width: 48ch; margin-top: 15px; }
-#gallery { background: var(--paper); color: var(--ink); }
-#gallery .section-title em { color: #8b2b49; }
-#gallery .section-heading p { color: #5e4851; }
-.gallery-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; }
-.gallery-heading p { padding-bottom: 4px; }
-.gallery-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: start; gap: clamp(10px, 2vw, 30px); }
-.gallery-item { position: relative; grid-column: span 4; aspect-ratio: 4 / 5; overflow: hidden; padding: 0; border: 0; border-radius: 4px; cursor: zoom-in; background: #e6d0d7; box-shadow: 0 12px 30px #290d1b29; transform: perspective(800px) rotateX(var(--pitch, 0deg)) rotateY(var(--yaw, 0deg)); transition: transform .22s ease-out, box-shadow .22s; }
-.gallery-item:nth-child(3n+2) { margin-top: clamp(20px, 5vw, 75px); }
-.gallery-item:nth-child(3n) { margin-top: clamp(6px, 2vw, 32px); }
-.gallery-item img { width: 100%; height: 100%; object-fit: cover; object-position: var(--crop, center 40%); }
-.gallery-item:hover { box-shadow: 0 24px 46px #290d1b40; }
-.gallery-item:focus-visible { outline-color: #8b2b49; }
-.gallery-item .gallery-open { position: absolute; right: 12px; bottom: 12px; display: grid; place-items: center; width: 36px; height: 36px; color: white; background: #24131dc9; border: 1px solid #ffffff55; border-radius: 50%; line-height: 1; }
-.lightbox-overlay { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 66px 20px 34px; background: #130c11f7; color: var(--paper); border: 0; overscroll-behavior: contain; }
-.lightbox-overlay::backdrop { background: #130c11; }
-.lightbox-overlay[open] { display: grid; grid-template-rows: minmax(0, 1fr) auto; place-items: center; gap: 18px; }
-.lightbox-img-wrap { display: grid; place-items: center; height: 100%; min-width: 0; }
-.lightbox-img-wrap img { width: auto; height: auto; max-width: min(85vw, 1100px); max-height: calc(100dvh - 140px); object-fit: contain; border-radius: 4px; }
-.lightbox-close, .lightbox-prev, .lightbox-next { position: absolute; z-index: 1; }
-.lightbox-close { right: 18px; top: 16px; }
-.lightbox-prev { left: 12px; top: 50%; translate: 0 -50%; }
-.lightbox-next { right: 12px; top: 50%; translate: 0 -50%; }
-.services-grid, .pricing-grid, .reviews-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
-.service-card, .pricing-plan, .review-card { display: flex; flex-direction: column; align-items: start; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: clamp(18px, 2.4vw, 34px); }
-.service-name, .plan-name, .form-title { font: 400 clamp(1.85rem, 2.85vw, 2.75rem)/1.05 var(--display); letter-spacing: -.025em; }
-.service-desc, .plan-tagline, .plan-duration, .plan-features, .review-text, .author-date { color: var(--muted); font-size: .9rem; }
-.service-desc, .plan-tagline { margin-top: 10px; }
-.service-footer { margin-top: auto; padding-top: 20px; }
-#pricing { background: var(--deep); }
-.pricing-plan.featured { border-color: #f07a9678; background: #361d29; }
-.plan-enquire { margin-top: 18px; color: var(--accent); font-size: .91rem; font-weight: 600; }
-.plan-features { margin: 14px 0 20px; padding-left: 18px; }
-.plan-features li { margin-block: 5px; }
-.plan-features .no { list-style: none; opacity: .9; margin-left: -18px; }
-.plan-features .no::before { content: '— '; }
-.plan-cta { margin-top: auto; }
-#booking { background: radial-gradient(ellipse at 16% 20%, #381e2b, var(--ink) 58%); }
-.booking-wrap { display: grid; grid-template-columns: 1fr 1.1fr; align-items: start; gap: clamp(28px, 6vw, 90px); }
-.booking-contact { display: grid; gap: 15px; margin-top: 26px; }
-.contact-text { color: var(--muted); font-size: .93rem; }
-.contact-text strong { display: block; color: var(--paper); font-size: .78rem; font-weight: 550; }
-.contact-text a:hover { text-decoration: underline; }
-.booking-form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: clamp(17px, 3vw, 36px); border: 1px solid var(--border); background: #2b1923d9; border-radius: 16px; box-shadow: 0 18px 50px #0e060b60; }
-.form-title, .form-wide { grid-column: 1 / -1; }
-.form-title { margin-bottom: 4px; }
-.form-group { min-width: 0; }
-.form-label { display: block; margin-bottom: 6px; font-size: .84rem; }
-.form-input, .form-select, .form-textarea { width: 100%; min-width: 0; min-height: 48px; color: var(--paper); background: #1b1117; border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; font-size: 1rem; }
-.form-input::placeholder, .form-textarea::placeholder { color: var(--muted); opacity: 1; }
-.form-textarea { min-height: 106px; resize: vertical; }
-.form-submit { grid-column: 1 / -1; }
-.form-status { grid-column: 1 / -1; color: var(--accent); font-size: .86rem; }
-.form-status:empty { display: none; }
-#reviews { background: var(--deep); }
-.reviews-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.stars { color: var(--accent); letter-spacing: .13em; }
-.review-text { margin: 12px 0 20px; }
-.review-author { display: flex; align-items: center; gap: 10px; margin-top: auto; }
-.author-avatar { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; color: var(--accent); border: 1px solid var(--border); flex: none; }
-.author-name { font-size: .9rem; }
-.author-date { font-size: .78rem; }
-#instagram { text-align: center; }
-.ig-follow-wrap { margin-top: 26px; }
-.ig-follow svg, .wa-float svg { width: 21px; height: 21px; fill: currentColor; }
-footer { padding: 28px var(--gutter) 80px; border-top: 1px solid var(--border); }
-.footer-inner { max-width: var(--frame); margin: auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
-.footer-copy { font-size: .8rem; color: var(--muted); }
-.wa-float { position: fixed; z-index: 10; right: calc(clamp(12px, 2vw, 26px) + env(safe-area-inset-right, 0px) + var(--wa-viewport-right, 0px)); bottom: calc(max(16px, env(safe-area-inset-bottom, 0px)) + var(--wa-viewport-bottom, 0px)); width: 52px; height: 52px; display: grid; place-items: center; border-radius: 50%; color: #12351e; background: #25d366; box-shadow: 0 6px 24px #0e050a80; }
-.wa-float:hover { background: #40e479; }
-.wa-float svg { width: 26px; height: 26px; }
-@media (max-width: 1000px) {
-  .services-grid, .pricing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .nav-links { gap: 14px; }
-  .hero-title { font-size: clamp(4.4rem, 9.3vw, 8rem); }
-}
-@media (max-width: 820px) {
-  html { scroll-padding-top: 74px; }
-  .nav-inner { min-height: 64px; gap: 8px; }
-  .nav-links { display: none; }
-  .nav-book { margin-left: auto; padding-inline: 14px; }
-  .menu-toggle.circle-btn { display: grid; }
-  .mobile-menu:not([hidden]) { display: grid; padding: 8px var(--gutter) 14px; border-top: 1px solid var(--border); }
-  .mobile-menu a { padding: 10px 0; }
-  .hero-inner { min-height: auto; grid-template-columns: 1fr; padding-top: 46px; gap: 20px; }
-  .hero-title { font-size: clamp(4.7rem, 14vw, 7.4rem); }
-  .hero-cta { margin-top: 22px; }
-  .gallery-heading { display: block; }
-  .gallery-item { grid-column: span 6; }
-  .gallery-item:nth-child(n) { margin-top: 0; }
-  .gallery-item:nth-child(even) { margin-top: 16px; }
-  .booking-wrap { grid-template-columns: 1fr; }
-  .reviews-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (max-width: 460px) {
-  .brand img { width: 32px; height: 32px; }
-  .brand span { font-size: 1.5rem; }
-  .hero-title { font-size: clamp(3.55rem, 14vw, 4.7rem); }
-  .hero-cta a { padding-inline: 15px; }
-  .services-grid, .pricing-grid, .reviews-grid { grid-template-columns: 1fr; }
-  .booking-form { grid-template-columns: 1fr; }
-}
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { animation-duration: 0s !important; transition-duration: 0s !important; }
-}
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap">
 
-/* Scroll-driven portfolio */
-.gallery-intro { min-width: 0; }
-.gallery-toolbar { display: grid; gap: 9px; justify-items: end; }
-.gallery-toolbar p { margin-top: 0; }
-.gallery-view-switch {
-  display: inline-flex; align-items: center; gap: 4px; padding: 4px;
-  border: 1px solid #8b2b494d; border-radius: 99px;
-}
-.gallery-view-switch[hidden], .gallery-grid[hidden], .gallery-story[hidden] { display: none; }
-.gallery-view-switch button {
-  border: 0; border-radius: 99px; min-height: 40px; padding: 6px 16px;
-  background: transparent; color: #713145; font-size: .88rem; font-weight: 600;
-}
-.gallery-view-switch button:hover { background: #8b2b4913; }
-.gallery-view-switch button[aria-pressed="true"] { background: #8b2b49; color: white; }
-.gallery-view-switch button:focus-visible { outline-color: #8b2b49; }
-.gallery-story {
-  --story-top: 87px;
-  --story-height: clamp(280px, calc(100svh - 146px), 700px);
-  --story-step: clamp(200px, 45svh, 375px);
-  height: calc(var(--story-height) + var(--story-step) * var(--story-steps, 5));
-}
-.gallery-stage {
-  position: sticky; top: var(--story-top); display: grid; grid-template-rows: minmax(0, 1fr) auto;
-  height: var(--story-height); overflow: clip; isolation: isolate; border-radius: 15px;
-  background: radial-gradient(ellipse at 50% 35%, #6b344b 0%, #3b202e 46%, #1b1118 85%);
-  color: var(--paper); border: 1px solid #1b1118; box-shadow: 0 16px 45px #390e2328;
-}
-.gallery-scene { position: relative; min-height: 0; overflow: clip; perspective: 1050px; }
-.gallery-scene::before {
-  content: ''; position: absolute; inset: 5% 13%; border: 1px solid #f07a9630;
-  border-radius: 50%; transform: rotate(-12deg); pointer-events: none;
-}
-.gallery-planes { position: absolute; inset: 0; transform-style: preserve-3d; pointer-events: none; }
-.gallery-shot {
-  position: absolute; top: 50%; left: 50%; width: min(46%, 495px); height: 87%;
-  display: grid; place-items: center; padding: 0; border: 0; background: transparent;
-  transform: translate3d(calc(-50% + var(--story-x, 0%)), -50%, var(--story-z, 0px))
-    rotateY(var(--story-yaw, 0deg)) rotateZ(var(--story-roll, 0deg));
-  opacity: var(--story-opacity, 0); visibility: hidden; pointer-events: none;
-  cursor: zoom-in;
-}
-.gallery-shot[data-in-range] { visibility: visible; }
-.gallery-shot[data-current] { pointer-events: auto; }
-.gallery-shot img {
-  width: 100%; height: 100%; min-height: 0; object-fit: contain;
-  filter: brightness(var(--story-light, 1)) drop-shadow(0 15px 24px #0e060b80);
-}
-.gallery-shot:focus-visible { outline-offset: -2px; border-radius: 6px; }
-.gallery-stage-footer {
-  position: relative; z-index: 1; display: grid; grid-template-columns: 1fr auto 1fr;
-  align-items: center; gap: 12px; padding: 10px clamp(10px, 3vw, 24px);
-  border-top: 1px solid #ffffff24; background: #20141b;
-}
-.gallery-stage-footer button[aria-disabled="true"] { opacity: .45; cursor: default; }
-.gallery-stage-controls { display: flex; align-items: center; gap: 12px; }
-.gallery-story-count { min-width: 3.75rem; color: var(--paper); text-align: center; font-size: .78rem; font-variant-numeric: tabular-nums; }
-.gallery-progress { display: flex; align-items: center; gap: 4px; }
-.gallery-progress span { display: block; width: clamp(9px, 1.6vw, 23px); height: 3px; border-radius: 9px; background: #ffffff36; }
-.gallery-progress span[data-reached] { background: var(--accent); }
-.gallery-grid-shortcut {
-  justify-self: end; border: 1px solid #ffffff36; border-radius: 99px; min-height: 44px;
-  padding: 6px 13px; background: transparent; color: var(--paper); font-size: .82rem; white-space: nowrap;
-}
-.gallery-grid-shortcut:hover { border-color: var(--accent); }
-@media (max-width: 820px) {
-  .gallery-toolbar { justify-items: start; margin-top: 16px; }
-  .gallery-story { --story-top: 75px; --story-height: clamp(265px, calc(100svh - 143px), 620px); }
-  .gallery-shot { width: 66%; height: 87%; }
-  .gallery-stage { border-radius: 10px; }
-}
-@media (max-width: 460px) {
-  .gallery-stage-footer { grid-template-columns: 1fr auto; gap: 6px; }
-  .gallery-progress { display: none; }
-  .gallery-stage-controls { gap: 6px; }
-  .gallery-grid-shortcut { padding-inline: 10px; }
-}
-
-/* Typography and depth throughout the site */
-.brand span { font-weight: 800; font-size: 1.35rem; letter-spacing: -.06em; }
-.hero-title { font-weight: 800; font-size: clamp(4rem, 8.2vw, 8.8rem); letter-spacing: -.085em; line-height: .83; }
-.hero-title em { display: inline-block; font: 600 .57em/1.05 var(--body); font-style: normal; letter-spacing: -.065em; }
-.hero-sub { max-width: 34ch; }
-.eyebrow { font-size: .73rem; letter-spacing: .15em; }
-.section-title { font-weight: 800; font-size: clamp(2.85rem, 6vw, 6.5rem); line-height: .93; letter-spacing: -.075em; }
-.section-title em { font-weight: inherit; font-style: normal; }
-.service-name, .plan-name, .form-title { font-weight: 700; font-size: clamp(1.43rem, 2.15vw, 2.25rem); letter-spacing: -.045em; }
-.service-desc, .plan-tagline, .plan-duration, .plan-features, .review-text { font-size: clamp(.94rem, 1vw, 1.04rem); }
-.btn-primary, .btn-ghost, .service-btn, .plan-cta, .form-submit, .ig-follow { font-weight: 700; }
-.hero {
-  background: radial-gradient(ellipse at 75% 48%, #693449, #321c2b 42%, var(--ink) 76%);
-}
-.page-section.depth-section { position: relative; isolation: isolate; }
-.depth-section .section-inner { position: relative; }
-#services { background: radial-gradient(ellipse at 14% -5%, #3c202d, transparent 62%), var(--ink); }
-.services-grid, .pricing-grid, .reviews-grid { gap: clamp(15px, 2vw, 27px); }
-.service-card, .pricing-plan, .review-card {
-  position: relative;
-  transform: perspective(930px) rotateX(var(--pitch, 0deg)) rotateY(var(--yaw, 0deg));
-  transform-style: preserve-3d;
-  transition: transform .24s ease-out, border-color .24s ease;
-  border-radius: 14px;
-  border-color: #f6a8bd45;
-  box-shadow: 0 6px 0 #140b12, 0 7px 0 #f07a9640, 0 22px 33px #0b050b69, inset 0 1px 0 #ffffff24;
-}
-.service-card:focus-within, .pricing-plan:focus-within { border-color: var(--accent); }
-.service-card > *, .pricing-plan > *, .review-card > * { transform: translateZ(7px); }
-.service-card {
-  padding-top: clamp(23px, 3vw, 38px);
-  background: radial-gradient(ellipse at 86% 10%, #623148, #2b1824 58%, #21131d 100%);
-}
-.service-card:nth-child(even) { background: radial-gradient(ellipse at 88% 0%, #512a43, #271721 56%, #1e121b); }
-.service-aperture {
-  width: 45px; height: 45px; margin-bottom: 22px; border-radius: 50%;
-  border: 1px solid #ffd5e084; transform: translateZ(19px);
-  background: radial-gradient(circle, #180c14 0 24%, transparent 26%),
-    conic-gradient(from 35deg, #ed83a0, #61344b 15%, #da638c 26%, #58314a 37%, #bb557d 51%, #49273d 63%, #e9829e 78%, #623049 88%, #ed83a0);
-  box-shadow: 0 6px 0 #251421, 0 7px 0 #f07a9664, 0 9px 16px #090509a1, inset 0 0 0 3px #1108126b;
-}
-.service-card:nth-child(2) .service-aperture { rotate: 40deg; }
-.service-card:nth-child(3) .service-aperture { rotate: 80deg; }
-.service-card:nth-child(4) .service-aperture { rotate: 120deg; }
-#pricing { background: radial-gradient(ellipse at 68% 65%, #4a2337, transparent 73%), #21141e; }
-.pricing-grid { align-items: stretch; }
-.pricing-plan { background: linear-gradient(149deg,#382233,#20131d 76%); }
-.pricing-plan.featured {
-  background: linear-gradient(145deg, #70374c, #381d2d 53%, #261521 100%);
-  border-color: #f07a96aa;
-  box-shadow: 0 7px 0 #2d1121, 0 8px 0 #f07a9670, 0 24px 45px #0b050b8c, inset 0 1px 0 #ffffff45;
-}
-.plan-name { color: var(--paper); }
-.plan-enquire { padding: 5px 10px; border: 1px solid #f07a9656; background: #180c1680; border-radius: 5px; }
-#booking { background: radial-gradient(ellipse at 20% 36%, #4b263c, transparent 63%), #1a1019; }
-.booking-form {
-  position: relative; background: linear-gradient(147deg, #392638, #241724 68%);
-  border-color: #e996b262; border-radius: 16px;
-  box-shadow: 0 7px 0 #1e101b, 0 8px 0 #f07a9652, 0 15px 0 #2e1828, 0 16px 0 #f07a9638,
-    0 31px 70px #0804089c, inset 0 1px 0 #ffffff22;
-}
-.booking-form input, .booking-form select, .booking-form textarea { box-shadow: inset 0 3px 8px #09040a70, 0 1px 0 #ffffff10; }
-.booking-prints {
-  position: relative; width: min(90%, 390px); height: clamp(145px, 21vw, 225px); margin-top: 32px;
-  perspective: 750px; pointer-events: none;
-}
-.booking-prints img {
-  position: absolute; left: 46%; top: 50%; width: 49%; height: 92%;
-  object-fit: cover; object-position: center 38%; border: 5px solid #ffe2e7; border-radius: 3px;
-  box-shadow: 0 15px 27px #0903099c;
-  transform: translate3d(-80%, -48%, 15px) rotateY(17deg) rotateZ(-12deg);
-}
-.booking-prints img + img {
-  transform: translate3d(-8%, -55%, -34px) rotateY(-22deg) rotateZ(13deg);
-  filter: brightness(.84);
-}
-#reviews { background: radial-gradient(ellipse at 90% 10%, #4b2539, transparent 56%), #21151f; }
-.review-card {
-  background: linear-gradient(149deg, #3a2436, #251824 65%);
-  border-color: #ffb7ce38;
-}
-.review-card:nth-child(even) { background: linear-gradient(145deg, #47283e, #291b29 62%); }
-.review-card .stars { color: #ff9cb6; }
-.author-avatar {
-  background: linear-gradient(140deg, #f58baa, #a43861);
-  border-color: #ffd0db8c; color: #180c15; font-weight: 800;
-  box-shadow: 0 3px 0 #4c2038, 0 5px 10px #10071180;
-}
-#instagram {
-  background: radial-gradient(ellipse at 72% 44%, #6e354a, #382031 45%, #1c111c 78%);
-  overflow: clip; text-align: left;
-}
-.instagram-stage {
-  min-height: clamp(260px, 31vw, 460px); display: grid; grid-template-columns: .95fr 1fr;
-  align-items: center; gap: clamp(10px, 4vw, 56px);
-}
-.instagram-stage .section-heading { margin: 0; }
-.instagram-stage .ig-follow { background: #f07a96; color: #190f17; border-color: #ffd1dc80; box-shadow: 0 5px 0 #87354f, 0 14px 24px #180a14a6; }
-.instagram-stage .ig-follow:hover { background: #ffb8cb; }
-
-
-
-
-.site-footer { background: #160f14; }
-.site-footer .footer-inner {
-  padding: clamp(14px, 2vw, 25px); background: linear-gradient(146deg, #2c1c28, #1f141e);
-  border-radius: 11px; border: 1px solid #f07a9638;
-  box-shadow: 0 5px 0 #100810, 0 6px 0 #f07a9626, 0 16px 28px #0b050a70;
-}
-@media (max-width: 820px) {
-  .hero-title { font-size: clamp(4.3rem, 13vw, 7.2rem); }
-  .booking-prints { margin-top: 20px; }
-  .instagram-stage { grid-template-columns: 1fr; }
-
-}
-@media (max-width: 460px) {
-  .hero-title { font-size: clamp(3.9rem, 14vw, 4.55rem); }
-  .booking-prints { width: 76%; }
-  .service-aperture { width: 38px; height: 38px; margin-bottom: 17px; }
-  .site-footer .footer-inner { padding: 14px; }
-}
-
-/* Phone navigation, touch galleries, and social mark */
-html { scroll-padding-top: calc(var(--nav-height, 75px) + 16px); }
-.gallery-story { --story-top: calc(var(--nav-height, 75px) + 12px); }
-.nav-book .short-book-label, .rail-controls { display: none; }
-.mobile-menu:not([hidden]) { position: absolute; top: 100%; inset-inline: 0; background: #1b1219; max-height: min(70svh, 440px); overflow-y: auto; }
-.rail-slide { display: contents; }
-.section-title { letter-spacing: -.05em; word-spacing: .045em; text-wrap: balance; }
-#instagram { background: radial-gradient(ellipse at 50% 15%, #51283d, #21141f 72%); text-align: center; }
-.instagram-stage { display: block; min-height: 0; }
-.instagram-stage .ig-follow { display: inline-flex; max-width: 100%; background: #2d1928; color: var(--paper); border-color: #f07a965d; }
-.instagram-stage .ig-follow:hover { background: #492638; }
-.ig-badge {
-  position: relative; display: grid; place-items: center; flex: 0 0 42px; height: 42px; border-radius: 12px;
-  color: white; border: 1px solid #ffe1fb8c;
-  background: radial-gradient(circle at 21% 95%, #fff780 0, #ffbc43 16%, transparent 42%),
-    radial-gradient(circle at 74% 95%, #ff7541, transparent 46%),
-    linear-gradient(139deg, #6945e9, #a626c0 36%, #ed2880 68%, #fa7050);
-  transform: perspective(200px) rotateX(14deg) rotateY(-18deg) rotateZ(-7deg);
-  box-shadow: 3px 4px 0 #77245e, 5px 7px 0 #401536, 7px 9px 15px #110811b0, inset 0 2px 3px #ffffff6b;
-  transition: transform .2s ease;
-}
-.ig-follow .ig-badge svg { width: 23px; height: 23px; filter: drop-shadow(0 1px 2px #4d0d45bb); }
-.ig-follow:hover .ig-badge, .ig-follow:focus-visible .ig-badge, .ig-follow:active .ig-badge {
-  transform: perspective(200px) translateZ(10px) rotateX(-8deg) rotateY(12deg) rotateZ(4deg);
-}
-.ig-follow-wrap .ig-follow { padding: 10px 20px 10px 12px; min-height: 62px; }
-@media (max-width: 820px) {
-  .site-nav { backdrop-filter: none; background: #160f14; }
-  .nav-inner { min-height: 58px; }
-  .mobile-menu:not([hidden]) { box-shadow: 0 12px 25px #0e060b99; }
-  .hero-inner { padding-block: 32px 33px; }
-  .page-section { padding-block: clamp(36px, 8vw, 65px); }
-  .section-heading { margin-bottom: 23px; }
-  .section-title { font-size: clamp(2.35rem, 8.4vw, 4.15rem); line-height: 1.04; }
-  .gallery-story { --story-height: clamp(260px, calc(100svh - 131px), 620px); }
-  .rail-controls:not([hidden]) {
-    display: flex; justify-content: center; align-items: center; gap: 8px; margin-bottom: 12px;
-  }
-  .rail-controls output { min-width: 3.5rem; text-align: center; color: var(--muted); font-variant-numeric: tabular-nums; font-size: .84rem; }
-  .rail-controls button[aria-disabled="true"] { opacity: .46; cursor: default; }
-  .mobile-rail {
-    --peek: 20px;
-    position: relative; display: flex; gap: 12px; align-items: stretch; min-width: 0;
-    overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory;
-    scrollbar-width: none; padding-block: 7px 18px;
-  }
-  .mobile-rail::-webkit-scrollbar { display: none; }
-  .mobile-rail::after { content: ''; flex: 0 0 calc(var(--peek) - 12px); }
-  .rail-slide {
-    display: flex; flex: 0 0 calc(100% - var(--peek)); min-width: 0;
-    scroll-snap-align: start; scroll-snap-stop: always;
-  }
-  .rail-slide > :is(.service-card, .pricing-plan, .review-card) {
-    min-width: 0; width: 100%; padding: 18px;
-    transform: perspective(760px) translateZ(var(--rail-z, 0px)) rotateY(var(--rail-yaw, 0deg));
-    transform-origin: var(--rail-origin, center) center; transition: none;
-    box-shadow: 0 6px 0 #140b12, 0 7px 0 #f07a9660, 0 12px 17px #0b050b65;
-  }
-  .rail-slide > :is(.service-card, .pricing-plan, .review-card) > * { transform: none; }
-  .rail-slide .service-aperture { margin-bottom: 13px; width: 37px; height: 37px; }
-  .service-desc, .review-text, .plan-features, .plan-tagline, .plan-duration { font-size: .95rem; line-height: 1.52; }
-  .service-name, .plan-name, .form-title { font-size: clamp(1.35rem, 5.5vw, 1.9rem); line-height: 1.12; }
-  .plan-features { list-style: none; padding: 0; width: 100%; }
-  .plan-features li, .plan-features .no { display: grid; grid-template-columns: .9rem minmax(0, 1fr); gap: 6px; margin-left: 0; }
-  .plan-features li::before { content: '•'; color: var(--accent); }
-  .plan-features .no::before { content: '–'; color: var(--muted); }
-  .plan-enquire { margin-top: 11px; padding-block: 3px; }
-  .plan-duration { margin-top: 5px; }
-  .service-footer, .service-btn, .plan-cta { width: 100%; }
-  .booking-wrap { gap: 24px; }
-  .booking-form { grid-template-columns: minmax(0, 1fr); min-width: 0; width: 100%; }
-  .form-input, .form-select, .form-textarea { display: block; max-width: 100%; }
-  .form-input[type="date"] { -webkit-appearance: none; appearance: none; min-inline-size: 0; }
-  .form-input[type="date"]::-webkit-date-and-time-value { text-align: left; min-height: 1.35em; }
-  .booking-prints { display: none; }
-  .contact-text a { overflow-wrap: anywhere; }
-  .site-footer .footer-inner { display: grid; gap: 14px; }
-  .wa-float { width: 46px; height: 46px; right: calc(12px + env(safe-area-inset-right, 0px) + var(--wa-viewport-right, 0px)); }
-}
-@media (max-width: 460px) {
-  :root { --gutter: clamp(15px, 4.8vw, 22px); }
-  .nav-inner { gap: 8px; }
-  .brand { gap: 6px; }
-  .brand img { width: 29px; height: 29px; }
-  .nav-book { padding-inline: 13px; min-height: 42px; }
-  .nav-book .long-book-label { display: none; }
-  .nav-book .short-book-label { display: inline; }
-  .hero-title { font-size: clamp(3.35rem, 13.6vw, 4.45rem); }
-  .hero-cta a { padding-inline: 12px; }
-}
-
-
-/* Full-bleed, horizontal hero sequence */
-.hero-inner {
-  min-height: clamp(360px, 58svh, 520px);
-  padding-block: clamp(30px, 5svh, 56px);
-  grid-template-columns: minmax(0, 1fr);
-  align-items: center;
-}
-.hero-backdrop, .hero-backdrop::after { position: absolute; inset: 0; pointer-events: none; }
-.hero-backdrop { overflow: hidden; }
-.hero-backdrop::after {
-  content: '';
-  background: linear-gradient(90deg, #160f14 0%, #160f14e6 30%, #160f1470 53%, transparent 74%),
-    linear-gradient(0deg, #160f145c, transparent 24%);
-}
-.hero-filmstrip {
-  display: flex; height: 100%;
-  animation: hero-filmstrip 12s cubic-bezier(.65, 0, .35, 1) infinite paused;
-}
-.hero[data-sliding] .hero-filmstrip { animation-play-state: running; }
-.hero-slide { position: relative; flex: 0 0 100%; overflow: hidden; }
-.hero-slide img {
-  position: absolute; inset: 0; width: 100%; height: 100%;
-  object-fit: contain; object-position: 78% center;
-}
-@keyframes hero-filmstrip {
-  0%, 41.5% { transform: translate3d(0, 0, 0); }
-  50%, 91.5% { transform: translate3d(-100%, 0, 0); }
-  100% { transform: translate3d(-200%, 0, 0); }
-}
-.hero-copy { padding-block: 0; }
-.hero-title { margin-block: 12px 16px; }
-.hero-cta { margin-top: 22px; }
-.hero-sub { color: #f4e6ea; }
-.hero-cta .btn-ghost { background: #160f14a6; border-color: #fff0f36b; }
-@media (max-width: 820px) {
-  .hero-inner { min-height: clamp(330px, 56svh, 435px); align-items: end; padding-block: 26px 30px; }
-  .hero-slide img { object-position: 85% center; }
-  .hero-backdrop::after {
-    background: linear-gradient(0deg, #160f14d9 0%, #160f14a3 32%, #160f1440 65%, transparent 94%),
-      linear-gradient(90deg, #160f14bd 0%, #160f144a 55%, transparent 100%);
-  }
-  .hero-title { text-shadow: 0 4px 25px #160f14b5; }
-  .hero-cta { margin-top: 19px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .hero-filmstrip { animation: none; }
-}
-  </style>
+  <link rel="preload" as="image" href="portrait1-960.webp" imagesrcset="portrait1-480.webp 480w, portrait1-960.webp 960w" imagesizes="(max-width: 820px) 76vw, 38vw" fetchpriority="high">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js" crossorigin>
+  <link rel="stylesheet" href="styles/main.css">
+  <script>
+    document.documentElement.classList.replace('no-js', 'js');
+  </script>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
-<header class="site-nav">
-  <nav aria-label="Main navigation">
-    <div class="nav-inner">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Subtle 35mm darkroom film grain overlay -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Custom optical magnetic cursor (desktop fine pointer only) -->
+  <div class="optical-cursor" id="optical-cursor" aria-hidden="true">
+    <span class="optical-cursor__dot"></span>
+    <span class="optical-cursor__ring">
+      <span class="optical-cursor__label" id="cursor-label"></span>
+    </span>
+  </div>
+
+  <!-- Minimal floating glass header -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-bar" aria-label="Main navigation">
       <a class="brand" href="#home" aria-label="FlirtCity Photography home">
-        <img src="logo-small.webp" alt="" width="42" height="42"><span>FlirtCity</span>
+        <span class="brand__frame" aria-hidden="true">
+          <img class="brand__mark" src="logo-small.webp" alt="" width="40" height="40" decoding="async">
+        </span>
+        <span class="brand__lockup">
+          <span class="brand__name">FlirtCity</span>
+          <span class="brand__loc">LEFKOŞA · ATELIER</span>
+        </span>
       </a>
+
       <ul class="nav-links">
+        <li><a href="#gallery" data-cursor-hover>Portfolio</a></li>
+        <li><a href="#packages" data-cursor-hover>Sessions</a></li>
+        <li><a href="#reviews" data-cursor-hover>Reviews</a></li>
+        <li><a href="#instagram" data-cursor-hover>Instagram</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="btn btn--safelight btn--sm" href="#booking" data-magnetic data-cursor-hover="BOOK">
+          <span>Book</span>
+          <span class="btn__arrow" aria-hidden="true">↗</span>
+        </a>
+        <button type="button" class="menu-trigger" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="menu-trigger__line"></span>
+          <span class="menu-trigger__line"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Full-screen mobile architectural navigation drawer -->
+  <div class="mobile-drawer" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation" hidden>
+    <div class="mobile-drawer__inner">
+      <div class="mobile-drawer__meta">
+        <span>FLIRTCITY ARCHIVE</span>
+        <span>35.1856° N · 33.3823° E</span>
+      </div>
+
+      <nav class="mobile-drawer__nav" aria-label="Mobile links">
+        <a class="mobile-drawer__link" href="#gallery">
+          <span class="mobile-drawer__idx">01</span>
+          <span class="mobile-drawer__text">Portfolio</span>
+          <span class="mobile-drawer__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="mobile-drawer__link" href="#packages">
+          <span class="mobile-drawer__idx">02</span>
+          <span class="mobile-drawer__text">Sessions</span>
+          <span class="mobile-drawer__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="mobile-drawer__link" href="#reviews">
+          <span class="mobile-drawer__idx">03</span>
+          <span class="mobile-drawer__text">Reviews</span>
+          <span class="mobile-drawer__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="mobile-drawer__link" href="#instagram">
+          <span class="mobile-drawer__idx">04</span>
+          <span class="mobile-drawer__text">Instagram</span>
+          <span class="mobile-drawer__arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="mobile-drawer__link mobile-drawer__link--accent" href="#booking">
+          <span class="mobile-drawer__idx">05</span>
+          <span class="mobile-drawer__text">Book a Session</span>
+          <span class="mobile-drawer__arrow" aria-hidden="true">↗</span>
+        </a>
+      </nav>
+
+      <div class="mobile-drawer__footer">
+        <a href="tel:+905338473380">+90 (533) 847-3380</a>
+        <a href="mailto:flirtcityphotography@gmail.com">flirtcityphotography@gmail.com</a>
+        <a href="https://instagram.com/shot_by_flirt" target="_blank" rel="noopener">@shot_by_flirt ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ================================================================
+         01 · FULL-VIEWPORT 3D SPATIAL HERO (100svh)
+         ================================================================ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <!-- Interactive 3D Kinetic Portrait Stage (WebGL Three.js + instant CSS 3D fallback) -->
+      <div class="hero-stage" id="hero-stage" data-active="0" data-cursor-hover="ORBIT">
+        <div class="hero-webgl" id="hero-webgl" aria-hidden="true"></div>
+
+        <!-- Immediate LCP + graceful CSS 3D spatial portrait fallback -->
+        <div class="hero-fallback" id="hero-fallback" aria-hidden="true">
+          <div class="hero-fallback__orbit" id="hero-fallback-orbit">
+            <figure class="hero-plate" data-hero-plate="0" data-state="active">
+              <img src="portrait1-960.webp" srcset="portrait1-480.webp 480w, portrait1-960.webp 960w" sizes="(max-width: 820px) 76vw, 38vw" width="960" height="1280" alt="" fetchpriority="high" decoding="sync">
+              <span class="hero-plate__glint"></span>
+            </figure>
+            <figure class="hero-plate" data-hero-plate="1" data-state="next">
+              <img src="portrait2-480.webp" srcset="portrait2-480.webp 480w, portrait2-960.webp 960w" sizes="(max-width: 820px) 58vw, 28vw" width="960" height="1280" alt="" loading="lazy" decoding="async">
+              <span class="hero-plate__glint"></span>
+            </figure>
+            <figure class="hero-plate" data-hero-plate="2" data-state="far-next">
+              <img src="portrait3-480.webp" srcset="portrait3-480.webp 480w, portrait3-960.webp 960w" sizes="(max-width: 820px) 48vw, 24vw" width="960" height="1280" alt="" loading="lazy" decoding="async">
+              <span class="hero-plate__glint"></span>
+            </figure>
+            <figure class="hero-plate" data-hero-plate="3" data-state="hidden">
+              <img src="portrait4-480.webp" srcset="portrait4-480.webp 480w, portrait4-960.webp 960w" sizes="(max-width: 820px) 48vw, 24vw" width="960" height="1280" alt="" loading="lazy" decoding="async">
+              <span class="hero-plate__glint"></span>
+            </figure>
+            <figure class="hero-plate" data-hero-plate="4" data-state="far-prev">
+              <img src="portrait5-480.webp" srcset="portrait5-480.webp 480w, portrait5-960.webp 960w" sizes="(max-width: 820px) 48vw, 24vw" width="960" height="1280" alt="" loading="lazy" decoding="async">
+              <span class="hero-plate__glint"></span>
+            </figure>
+            <figure class="hero-plate" data-hero-plate="5" data-state="prev">
+              <img src="portrait6-480.webp" srcset="portrait6-480.webp 480w, portrait6-960.webp 960w" sizes="(max-width: 820px) 58vw, 28vw" width="960" height="1280" alt="" loading="lazy" decoding="async">
+              <span class="hero-plate__glint"></span>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Localized darkroom atmospheric scrim preserving 3D plate depth -->
+        <div class="hero-veil" aria-hidden="true"></div>
+      </div>
+
+      <!-- Optical viewfinder corner reticles & center axis hairline -->
+      <div class="hero-reticle" aria-hidden="true">
+        <span class="reticle-corner reticle-corner--tl"></span>
+        <span class="reticle-corner reticle-corner--tr"></span>
+        <span class="reticle-corner reticle-corner--bl"></span>
+        <span class="reticle-corner reticle-corner--br"></span>
+      </div>
+
+      <!-- Foreground editorial architecture -->
+      <div class="hero-shell">
+        <div class="hero-hud-top">
+          <div class="hud-chip">
+            <span class="hud-dot" aria-hidden="true"></span>
+            <span>OPTICAL ATELIER · LEFKOŞA</span>
+          </div>
+          <div class="hud-coords" aria-hidden="true">
+            <span>35.1856° N</span>
+            <span class="hud-sep">/</span>
+            <span>33.3823° E</span>
+            <span class="hud-sep">·</span>
+            <span id="hero-render-mode">OPTICAL 3D</span>
+          </div>
+        </div>
+
+        <div class="hero-copy">
+          <p class="hero-eyebrow">FlirtCity Photography · Lefkoşa</p>
+          <h1 class="hero-title" id="hero-title">
+            <span class="hero-title__line">FLIRTCITY</span>
+            <span class="hero-title__serif">Photography</span>
+          </h1>
+          <p class="hero-sub">Portraits and editorial photography that capture your most radiant self.</p>
+          <div class="hero-actions">
+            <a class="btn btn--safelight" href="#gallery" data-magnetic data-cursor-hover="VIEW">
+              <span>Explore Work</span>
+              <span class="btn__arrow" aria-hidden="true">↓</span>
+            </a>
+            <a class="btn btn--glass" href="#booking" data-magnetic data-cursor-hover="BOOK">
+              <span>Book Session</span>
+              <span class="btn__arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-hud-bottom">
+          <div class="hero-plate-info">
+            <span class="hero-swipe-cue" aria-hidden="true">SWIPE</span>
+            <span class="hero-plate-counter" id="hero-counter" aria-live="polite">01 / 06</span>
+            <span class="hud-sep hero-plate-title-sep" aria-hidden="true">·</span>
+            <span class="hero-plate-title" id="hero-plate-title">NOCTURNE I</span>
+            <span class="hud-sep hero-plate-opt-sep" aria-hidden="true">·</span>
+            <span class="hero-plate-optics" id="hero-plate-optics">85MM · ƒ/1.4 · ISO 100</span>
+          </div>
+
+          <div class="hero-controls" role="group" aria-label="Hero showcase controls">
+            <div class="hero-ticks" id="hero-ticks" role="tablist" aria-label="Select featured portrait">
+              <button type="button" class="hero-tick" role="tab" aria-selected="true" aria-label="Show portrait 1" data-hero-index="0"></button>
+              <button type="button" class="hero-tick" role="tab" aria-selected="false" aria-label="Show portrait 2" data-hero-index="1"></button>
+              <button type="button" class="hero-tick" role="tab" aria-selected="false" aria-label="Show portrait 3" data-hero-index="2"></button>
+              <button type="button" class="hero-tick" role="tab" aria-selected="false" aria-label="Show portrait 4" data-hero-index="3"></button>
+              <button type="button" class="hero-tick" role="tab" aria-selected="false" aria-label="Show portrait 5" data-hero-index="4"></button>
+              <button type="button" class="hero-tick" role="tab" aria-selected="false" aria-label="Show portrait 6" data-hero-index="5"></button>
+            </div>
+            <div class="hero-arrows">
+              <button type="button" class="icon-btn" id="hero-prev" aria-label="Previous hero portrait" data-cursor-hover>←</button>
+              <button type="button" class="icon-btn" id="hero-next" aria-label="Next hero portrait" data-cursor-hover>→</button>
+              <button type="button" class="icon-btn icon-btn--inspect" id="hero-inspect" aria-label="Inspect current portrait full-screen" data-cursor-hover="ZOOM">↗</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         02 · INTERACTIVE 3D PORTFOLIO RUNWAY + CONTACT SHEET
+         ================================================================ -->
+    <section class="section section--gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-head section-head--split" data-reveal>
+          <div class="section-head__left">
+            <p class="eyebrow">01 · Selected Archive</p>
+            <h2 class="section-title" id="gallery-title">Selected <em>work.</em></h2>
+          </div>
+          <div class="section-head__right">
+            <p class="section-lead">Swipe, drag, or switch to Grid. Tap any frame to inspect full resolution.</p>
+            <div class="view-toggle" role="group" aria-label="Portfolio view mode">
+              <button type="button" class="view-toggle__btn" id="view-runway" aria-pressed="true" aria-controls="gallery-runway" data-cursor-hover>
+                <span class="view-toggle__dot" aria-hidden="true"></span>
+                <span>Runway</span>
+              </button>
+              <button type="button" class="view-toggle__btn" id="view-sheet" aria-pressed="false" aria-controls="gallery-sheet" data-cursor-hover>
+                <span>Grid</span>
+              </button>
+            </div>
+          </div>
+        </header>
+      </div>
+
+      <!-- Mode A: Interactive 3D Depth-of-Field Portfolio Runway -->
+      <div class="runway-track" id="gallery-runway">
+        <div class="runway-sticky">
+          <div class="runway-viewport" id="runway-viewport" role="region" aria-label="Interactive 3D portfolio runway" tabindex="0" data-cursor-hover="DRAG">
+            <div class="runway-optics" aria-hidden="true">
+              <span class="runway-optics__ring"></span>
+              <span class="runway-optics__crosshair"></span>
+              <span class="runway-optics__glow"></span>
+            </div>
+
+            <div class="runway-stage" id="runway-stage">
+              <!-- Bound cleanly in scripts/app.js from canonical portfolio plates -->
+            </div>
+
+            <div class="runway-hud">
+              <div class="runway-hud__meta">
+                <span class="mono-tag" id="runway-count" aria-live="polite">01 / 06</span>
+                <span class="hud-sep" aria-hidden="true">·</span>
+                <span class="runway-hud__title" id="runway-caption">NOCTURNE I · 85MM · ƒ/1.4</span>
+              </div>
+
+              <div class="runway-progress" id="runway-progress" role="tablist" aria-label="Jump to portfolio frame"></div>
+
+              <div class="runway-hud__controls">
+                <button type="button" class="icon-btn" id="runway-prev" aria-label="Previous photograph" data-cursor-hover>←</button>
+                <button type="button" class="icon-btn" id="runway-next" aria-label="Next photograph" data-cursor-hover>→</button>
+                <button type="button" class="btn btn--glass btn--xs" id="runway-inspect" data-cursor-hover="ZOOM">
+                  <span>Inspect</span>
+                  <span aria-hidden="true">↗</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mode B: Asymmetric Editorial Contact Sheet Grid -->
+      <div class="container">
+        <div class="contact-sheet" id="gallery-sheet" hidden>
+          <button type="button" class="sheet-card sheet-card--hero" data-gallery-index="0" aria-label="Enlarge portfolio photograph 1: Nocturne I" data-cursor-hover="VIEW">
+            <span class="sheet-card__media">
+              <img src="portrait1-480.webp" srcset="portrait1-480.webp 480w, portrait1-960.webp 960w" sizes="(max-width: 820px) 92vw, 42vw" width="960" height="1280" alt="Editorial evening portrait in white gown by FlirtCity Photography" loading="lazy" decoding="async">
+              <span class="focus-brackets" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </span>
+            <span class="sheet-card__meta">
+              <span class="sheet-card__num">01</span>
+              <span class="sheet-card__title">Nocturne I</span>
+              <span class="sheet-card__spec">85MM · ƒ/1.4</span>
+            </span>
+          </button>
+
+          <button type="button" class="sheet-card sheet-card--offset" data-gallery-index="1" aria-label="Enlarge portfolio photograph 2: Studio Milestone" data-cursor-hover="VIEW">
+            <span class="sheet-card__media">
+              <img src="portrait2-480.webp" srcset="portrait2-480.webp 480w, portrait2-960.webp 960w" sizes="(max-width: 820px) 92vw, 32vw" width="960" height="1280" alt="Studio graduation portrait with floral bouquet by FlirtCity Photography" loading="lazy" decoding="async">
+              <span class="focus-brackets" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </span>
+            <span class="sheet-card__meta">
+              <span class="sheet-card__num">02</span>
+              <span class="sheet-card__title">Studio Milestone</span>
+              <span class="sheet-card__spec">50MM · ƒ/2.0</span>
+            </span>
+          </button>
+
+          <button type="button" class="sheet-card sheet-card--narrow" data-gallery-index="2" aria-label="Enlarge portfolio photograph 3: Marble Ascent" data-cursor-hover="VIEW">
+            <span class="sheet-card__media">
+              <img src="portrait3-480.webp" srcset="portrait3-480.webp 480w, portrait3-960.webp 960w" sizes="(max-width: 820px) 92vw, 26vw" width="960" height="1280" alt="Evening portrait on black marble staircase by FlirtCity Photography" loading="lazy" decoding="async">
+              <span class="focus-brackets" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </span>
+            <span class="sheet-card__meta">
+              <span class="sheet-card__num">03</span>
+              <span class="sheet-card__title">Marble Ascent</span>
+              <span class="sheet-card__spec">85MM · ƒ/1.8</span>
+            </span>
+          </button>
+
+          <button type="button" class="sheet-card sheet-card--offset" data-gallery-index="3" aria-label="Enlarge portfolio photograph 4: Midnight Tailor" data-cursor-hover="VIEW">
+            <span class="sheet-card__media">
+              <img src="portrait4-480.webp" srcset="portrait4-480.webp 480w, portrait4-960.webp 960w" sizes="(max-width: 820px) 92vw, 32vw" width="960" height="1280" alt="Night fashion portrait in structured black dress by FlirtCity Photography" loading="lazy" decoding="async">
+              <span class="focus-brackets" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </span>
+            <span class="sheet-card__meta">
+              <span class="sheet-card__num">04</span>
+              <span class="sheet-card__title">Midnight Tailor</span>
+              <span class="sheet-card__spec">50MM · ƒ/1.4</span>
+            </span>
+          </button>
+
+          <button type="button" class="sheet-card sheet-card--narrow-low" data-gallery-index="4" aria-label="Enlarge portfolio photograph 5: Warm Atelier" data-cursor-hover="VIEW">
+            <span class="sheet-card__media">
+              <img src="portrait5-480.webp" srcset="portrait5-480.webp 480w, portrait5-960.webp 960w" sizes="(max-width: 820px) 92vw, 26vw" width="960" height="1280" alt="Intimate architectural portrait in warm wood suite by FlirtCity Photography" loading="lazy" decoding="async">
+              <span class="focus-brackets" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </span>
+            <span class="sheet-card__meta">
+              <span class="sheet-card__num">05</span>
+              <span class="sheet-card__title">Warm Atelier</span>
+              <span class="sheet-card__spec">50MM · ƒ/1.8</span>
+            </span>
+          </button>
+
+          <button type="button" class="sheet-card sheet-card--hero" data-gallery-index="5" aria-label="Enlarge portfolio photograph 6: Velvet Lounge" data-cursor-hover="VIEW">
+            <span class="sheet-card__media">
+              <img src="portrait6-480.webp" srcset="portrait6-480.webp 480w, portrait6-960.webp 960w" sizes="(max-width: 820px) 92vw, 42vw" width="960" height="1280" alt="Editorial lounge portrait in espresso fur coat by FlirtCity Photography" loading="lazy" decoding="async">
+              <span class="focus-brackets" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </span>
+            <span class="sheet-card__meta">
+              <span class="sheet-card__num">06</span>
+              <span class="sheet-card__title">Velvet Lounge</span>
+              <span class="sheet-card__spec">85MM · ƒ/1.4</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         03 · UNIFIED INTERACTIVE SESSIONS & PACKAGES STUDIO
+         ================================================================ -->
+    <section class="section section--packages" id="packages" aria-labelledby="packages-title">
+      <div class="container">
+        <header class="section-head section-head--split" data-reveal>
+          <div class="section-head__left">
+            <p class="eyebrow">02 · Sessions &amp; Packages Studio</p>
+            <h2 class="section-title" id="packages-title">Find your <em>session.</em></h2>
+          </div>
+          <div class="section-head__right">
+            <p class="section-lead">One studio catalog — compare deliverables, preview each tier’s aesthetic, and lock your preferred session directly into WhatsApp.</p>
+          </div>
+        </header>
+
+        <!-- Mobile segmented pill tab bar (<= 820px) locked directly above live glass package card -->
+        <div class="package-tabs" id="package-tabs" role="tablist" aria-label="Choose a session package">
+          <button type="button" class="pkg-tab" role="tab" aria-selected="false" data-tier-tab="0">1 Hour</button>
+          <button type="button" class="pkg-tab" role="tab" aria-selected="true" data-tier-tab="1">2 Hours ★</button>
+          <button type="button" class="pkg-tab" role="tab" aria-selected="false" data-tier-tab="2">Prem 10</button>
+          <button type="button" class="pkg-tab" role="tab" aria-selected="false" data-tier-tab="3">Prem 15</button>
+        </div>
+
+        <div class="packages-studio">
+          <!-- Left: Interactive 4-Tier Architectural Selector -->
+          <div class="tier-list" id="tier-list" role="list">
+            <article class="tier-card spotlight-card" role="listitem" data-tier="0" data-package="1 Hour Session" tabindex="0">
+              <div class="tier-card__header">
+                <div class="tier-card__identity">
+                  <span class="tier-card__num">01</span>
+                  <div>
+                    <h3 class="tier-card__title">1 Hour Session</h3>
+                    <p class="tier-card__subtitle">Quick &amp; focused shoot</p>
+                  </div>
+                </div>
+                <span class="price-badge">Contact for pricing</span>
+              </div>
+
+              <p class="tier-card__desc">A focused shoot packed into one golden hour. Ideal for crisp portraits, headshots, or a clean content refresh.</p>
+
+              <ul class="tier-card__specs">
+                <li>8 edited photos</li>
+                <li>1 location</li>
+                <li>Professional editing</li>
+              </ul>
+
+              <div class="tier-card__footer">
+                <span class="tier-card__hint">Hover or tap to inspect dossier</span>
+                <a class="btn btn--glass btn--sm" href="#booking" data-package="1 Hour Session" data-cursor-hover="BOOK">
+                  <span>Select &amp; Book</span>
+                  <span class="btn__arrow" aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="tier-card tier-card--featured spotlight-card is-active" role="listitem" data-tier="1" data-package="2 Hour Session" tabindex="0">
+              <div class="tier-card__header">
+                <div class="tier-card__identity">
+                  <span class="tier-card__num">02</span>
+                  <div>
+                    <div class="tier-card__title-row">
+                      <h3 class="tier-card__title">2 Hour Session</h3>
+                      <span class="featured-pill">Featured</span>
+                    </div>
+                    <p class="tier-card__subtitle">More looks, more magic</p>
+                  </div>
+                </div>
+                <span class="price-badge price-badge--accent">Contact for pricing</span>
+              </div>
+
+              <p class="tier-card__desc">Unhurried creative time for multiple outfits, birthdays, dinner celebrations, or elevated editorial portraits.</p>
+
+              <ul class="tier-card__specs">
+                <li>8 edited photos</li>
+                <li>Multiple outfits</li>
+                <li>Birthdays &amp; dinner</li>
+              </ul>
+
+              <div class="tier-card__footer">
+                <span class="tier-card__hint">Most requested in Lefkoşa</span>
+                <a class="btn btn--safelight btn--sm" href="#booking" data-package="2 Hour Session" data-cursor-hover="BOOK">
+                  <span>Select &amp; Book</span>
+                  <span class="btn__arrow" aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="tier-card spotlight-card" role="listitem" data-tier="2" data-package="Premium 10 Photos" tabindex="0">
+              <div class="tier-card__header">
+                <div class="tier-card__identity">
+                  <span class="tier-card__num">03</span>
+                  <div>
+                    <h3 class="tier-card__title">Premium 10 Photos</h3>
+                    <p class="tier-card__subtitle">Bigger gallery, bolder you</p>
+                  </div>
+                </div>
+                <span class="price-badge">Contact for pricing</span>
+              </div>
+
+              <p class="tier-card__desc">Ten premium edited images with flexible locations and deeper creative direction — tailored for models and brands.</p>
+
+              <ul class="tier-card__specs">
+                <li>10 edited photos</li>
+                <li>Flexible locations</li>
+                <li>Models &amp; brands</li>
+              </ul>
+
+              <div class="tier-card__footer">
+                <span class="tier-card__hint">Editorial campaign ready</span>
+                <a class="btn btn--glass btn--sm" href="#booking" data-package="Premium 10 Photos" data-cursor-hover="BOOK">
+                  <span>Select &amp; Book</span>
+                  <span class="btn__arrow" aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="tier-card spotlight-card" role="listitem" data-tier="3" data-package="Premium 15 Photos" tabindex="0">
+              <div class="tier-card__header">
+                <div class="tier-card__identity">
+                  <span class="tier-card__num">04</span>
+                  <div>
+                    <h3 class="tier-card__title">Premium 15 Photos</h3>
+                    <p class="tier-card__subtitle">The ultimate collection</p>
+                  </div>
+                </div>
+                <span class="price-badge">Contact for pricing</span>
+              </div>
+
+              <p class="tier-card__desc">Fifteen signature edited photographs across flexible locations for maximum versatility, influencers, and full brand stories.</p>
+
+              <ul class="tier-card__specs">
+                <li>15 edited photos</li>
+                <li>Flexible locations</li>
+                <li>Influencers &amp; full suite</li>
+              </ul>
+
+              <div class="tier-card__footer">
+                <span class="tier-card__hint">Full creative versatility</span>
+                <a class="btn btn--glass btn--sm" href="#booking" data-package="Premium 15 Photos" data-cursor-hover="BOOK">
+                  <span>Select &amp; Book</span>
+                  <span class="btn__arrow" aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Right: Sticky Live Darkroom Dossier & Specification Inspector -->
+          <aside class="package-dossier spotlight-card" id="package-dossier" aria-live="polite" data-reveal>
+            <div class="package-dossier__media">
+              <img class="package-dossier__img" id="dossier-img" src="portrait3-480.webp" srcset="portrait3-480.webp 480w, portrait3-960.webp 960w" sizes="(max-width: 960px) 100vw, 40vw" width="960" height="1280" alt="Selected session aesthetic preview" loading="lazy" decoding="async">
+              <span class="focus-brackets focus-brackets--visible" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+              <div class="package-dossier__bar">
+                <span class="mono-tag" id="dossier-index">TIER 02 / 04</span>
+                <span class="price-badge price-badge--accent" id="dossier-price">Contact for pricing</span>
+              </div>
+            </div>
+
+            <div class="package-dossier__body">
+              <div class="package-dossier__head">
+                <span class="featured-pill" id="dossier-badge">Featured · Most Requested</span>
+                <h3 class="package-dossier__title" id="dossier-title">2 Hour Session</h3>
+                <p class="package-dossier__tagline" id="dossier-tagline">More looks, more magic</p>
+              </div>
+
+              <p class="package-dossier__desc" id="dossier-desc">More time, more looks, more magic. Ideal for multiple outfits, birthdays, dinner, or a relaxed creative shoot. Includes 8 beautifully edited photos of your choice.</p>
+
+              <dl class="dossier-specs">
+                <div>
+                  <dt>Deliverables</dt>
+                  <dd id="dossier-photos">8 edited photos of your choice</dd>
+                </div>
+                <div>
+                  <dt>Setting</dt>
+                  <dd id="dossier-scope">2-hour session · Multiple outfits / birthdays / dinner</dd>
+                </div>
+                <div>
+                  <dt>Post-Production</dt>
+                  <dd id="dossier-editing">Professional editing &amp; digital delivery</dd>
+                </div>
+                <div>
+                  <dt>Investment</dt>
+                  <dd>Contact for pricing · 30% deposit secures date</dd>
+                </div>
+              </dl>
+
+              <a class="btn btn--safelight btn--full" id="dossier-cta" href="#booking" data-package="2 Hour Session" data-magnetic data-cursor-hover="BOOK">
+                <span id="dossier-cta-label">Book This Package</span>
+                <span class="btn__arrow" aria-hidden="true">↗</span>
+              </a>
+              <p class="dossier-swipe-hint" aria-hidden="true">← Swipe card to compare tiers →</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         04 · EDITORIAL KINETIC REVIEWS (3D SPATIAL QUOTE DECK)
+         ================================================================ -->
+    <section class="section section--reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <header class="section-head section-head--split" data-reveal>
+          <div class="section-head__left">
+            <p class="eyebrow">03 · Client Impressions</p>
+            <h2 class="section-title" id="reviews-title">What clients <em>say.</em></h2>
+          </div>
+          <div class="section-head__right reviews-toolbar">
+            <span class="mono-tag" id="review-counter" aria-live="polite">01 / 06</span>
+            <div class="reviews-arrows" role="group" aria-label="Review navigation">
+              <button type="button" class="icon-btn" id="review-prev" aria-label="Previous review" data-cursor-hover>←</button>
+              <button type="button" class="icon-btn" id="review-next" aria-label="Next review" data-cursor-hover>→</button>
+            </div>
+          </div>
+        </header>
+
+        <div class="reviews-deck" id="reviews-deck" role="region" aria-label="Client testimonials deck" tabindex="0" data-cursor-hover="DRAG">
+          <div class="reviews-stage" id="reviews-stage">
+            <article class="quote-slide" data-review-index="0" data-state="active">
+              <div class="quote-slide__head">
+                <span class="quote-slide__stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="quote-slide__index">01 / 06</span>
+              </div>
+              <blockquote class="quote-slide__body">
+                “Working with FlirtCity Photography was an absolute dream. She made me feel so comfortable in front of the camera — the final images were beyond anything I could have imagined. Pure magic.”
+              </blockquote>
+              <footer class="quote-slide__meta">
+                <cite class="quote-slide__author">Sofia M.</cite>
+                <span class="quote-slide__session">Portrait Session · October 2025</span>
+              </footer>
+            </article>
+
+            <article class="quote-slide" data-review-index="1" data-state="next" aria-hidden="true">
+              <div class="quote-slide__head">
+                <span class="quote-slide__stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="quote-slide__index">02 / 06</span>
+              </div>
+              <blockquote class="quote-slide__body">
+                “Our wedding shoot was everything. FlirtCity Photography captured moments we didn't even realise were happening. Every photo tells our story perfectly. We'll be back for our anniversary!”
+              </blockquote>
+              <footer class="quote-slide__meta">
+                <cite class="quote-slide__author">Frederick &amp; Lena</cite>
+                <span class="quote-slide__session">Couples Session · March 2026</span>
+              </footer>
+            </article>
+
+            <article class="quote-slide" data-review-index="2" data-state="far" aria-hidden="true">
+              <div class="quote-slide__head">
+                <span class="quote-slide__stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="quote-slide__index">03 / 06</span>
+              </div>
+              <blockquote class="quote-slide__body">
+                “The brand shoot exceeded all expectations. FlirtCity understood our aesthetic immediately and delivered a cohesive gallery that transformed our entire social media presence.”
+              </blockquote>
+              <footer class="quote-slide__meta">
+                <cite class="quote-slide__author">Aisha K.</cite>
+                <span class="quote-slide__session">Brand Session · December 2025</span>
+              </footer>
+            </article>
+
+            <article class="quote-slide" data-review-index="3" data-state="hidden" aria-hidden="true">
+              <div class="quote-slide__head">
+                <span class="quote-slide__stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="quote-slide__index">04 / 06</span>
+              </div>
+              <blockquote class="quote-slide__body">
+                “I was nervous about my first professional shoot but FlirtCity's calm energy and creative direction made the whole experience feel natural. I finally love photos of myself!”
+              </blockquote>
+              <footer class="quote-slide__meta">
+                <cite class="quote-slide__author">Rachel T.</cite>
+                <span class="quote-slide__session">Graduation Session · January 2026</span>
+              </footer>
+            </article>
+
+            <article class="quote-slide" data-review-index="4" data-state="far" aria-hidden="true">
+              <div class="quote-slide__head">
+                <span class="quote-slide__stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="quote-slide__index">05 / 06</span>
+              </div>
+              <blockquote class="quote-slide__body">
+                “Hired FlirtCity Photography for our event. She was discreet, professional, and captured everything beautifully. Turnaround was fast and the gallery was stunning.”
+              </blockquote>
+              <footer class="quote-slide__meta">
+                <cite class="quote-slide__author">Nour &amp; Michael</cite>
+                <span class="quote-slide__session">Event Coverage · February 2026</span>
+              </footer>
+            </article>
+
+            <article class="quote-slide" data-review-index="5" data-state="prev" aria-hidden="true">
+              <div class="quote-slide__head">
+                <span class="quote-slide__stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="quote-slide__index">06 / 06</span>
+              </div>
+              <blockquote class="quote-slide__body">
+                “The editorial shoot we did together was a full creative collaboration. FlirtCity brought ideas I hadn't thought of, and the final images are genuinely gallery-worthy. 10/10.”
+              </blockquote>
+              <footer class="quote-slide__meta">
+                <cite class="quote-slide__author">Marco L.</cite>
+                <span class="quote-slide__session">Editorial Session · November 2025</span>
+              </footer>
+            </article>
+          </div>
+
+          <div class="reviews-rail" role="tablist" aria-label="Select client review">
+            <button type="button" class="rail-tab" role="tab" aria-selected="true" data-review-target="0" data-cursor-hover><span>01</span> Sofia M.</button>
+            <button type="button" class="rail-tab" role="tab" aria-selected="false" data-review-target="1" data-cursor-hover><span>02</span> Frederick &amp; Lena</button>
+            <button type="button" class="rail-tab" role="tab" aria-selected="false" data-review-target="2" data-cursor-hover><span>03</span> Aisha K.</button>
+            <button type="button" class="rail-tab" role="tab" aria-selected="false" data-review-target="3" data-cursor-hover><span>04</span> Rachel T.</button>
+            <button type="button" class="rail-tab" role="tab" aria-selected="false" data-review-target="4" data-cursor-hover><span>05</span> Nour &amp; Michael</button>
+            <button type="button" class="rail-tab" role="tab" aria-selected="false" data-review-target="5" data-cursor-hover><span>06</span> Marco L.</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         05 · PRECISION BOOKING STUDIO
+         ================================================================ -->
+    <section class="section section--booking" id="booking" aria-labelledby="booking-title">
+      <div class="container">
+        <div class="booking-layout">
+          <!-- Left: Studio Call Sheet -->
+          <div class="call-sheet" data-reveal>
+            <p class="eyebrow">04 · Reservations · Call Sheet</p>
+            <h2 class="section-title" id="booking-title">Book your <em>session.</em></h2>
+            <p class="section-lead">Select your package, preferred date, and time in Lefkoşa. Your details open directly into a pre-filled WhatsApp message.</p>
+
+            <div class="policy-ledger" aria-label="Booking policies">
+              <div class="policy-row">
+                <span class="policy-row__code">01 / CONFIRMATION</span>
+                <p class="policy-row__text">Availability confirmed directly within 24 hours.</p>
+              </div>
+              <div class="policy-row">
+                <span class="policy-row__code">02 / DEPOSIT</span>
+                <p class="policy-row__text">A 30% deposit secures your booking. The remainder is due on shoot day.</p>
+              </div>
+              <div class="policy-row">
+                <span class="policy-row__code">03 / TRANSPORT</span>
+                <p class="policy-row__text">Client covers transportation both ways for all shoots.</p>
+              </div>
+            </div>
+
+            <div class="studio-contacts">
+              <a class="contact-row" href="tel:+905338473380" data-cursor-hover>
+                <span class="contact-row__label">Phone / WhatsApp</span>
+                <span class="contact-row__value">+90 (533) 847-3380</span>
+                <span class="contact-row__arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="contact-row" href="mailto:flirtcityphotography@gmail.com" data-cursor-hover>
+                <span class="contact-row__label">Email</span>
+                <span class="contact-row__value">flirtcityphotography@gmail.com</span>
+                <span class="contact-row__arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="contact-row contact-row--static">
+                <span class="contact-row__label">Location</span>
+                <span class="contact-row__value">Lefkoşa</span>
+                <span class="contact-row__coord">35.1856° N, 33.3823° E</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Matte-Obsidian Booking Console -->
+          <form class="booking-console spotlight-card" id="booking-form" data-reveal>
+            <div class="booking-console__head">
+              <div>
+                <p class="mono-tag">DIRECT WHATSAPP HANDOFF</p>
+                <h3 class="booking-console__title">Request a booking</h3>
+              </div>
+              <span class="console-status-dot" aria-hidden="true"></span>
+            </div>
+
+            <!-- Interactive visual package selector synced bidirectionally with #inp-service -->
+            <fieldset class="package-pills-fieldset">
+              <legend class="field-label">Select package</legend>
+              <div class="package-pills" id="package-pills" role="radiogroup" aria-label="Choose a photography package">
+                <button type="button" class="pkg-pill" role="radio" aria-checked="false" data-pill-package="1 Hour Session" data-cursor-hover>
+                  <span class="pkg-pill__name">1 Hour Session</span>
+                  <span class="pkg-pill__meta">8 photos · 1 location</span>
+                </button>
+                <button type="button" class="pkg-pill" role="radio" aria-checked="false" data-pill-package="2 Hour Session" data-cursor-hover>
+                  <span class="pkg-pill__name">2 Hour Session</span>
+                  <span class="pkg-pill__meta">8 photos · Featured</span>
+                </button>
+                <button type="button" class="pkg-pill" role="radio" aria-checked="false" data-pill-package="Premium 10 Photos" data-cursor-hover>
+                  <span class="pkg-pill__name">Premium 10</span>
+                  <span class="pkg-pill__meta">10 photos · Flexible</span>
+                </button>
+                <button type="button" class="pkg-pill" role="radio" aria-checked="false" data-pill-package="Premium 15 Photos" data-cursor-hover>
+                  <span class="pkg-pill__name">Premium 15</span>
+                  <span class="pkg-pill__meta">15 photos · Full suite</span>
+                </button>
+              </div>
+            </fieldset>
+
+            <div class="form-grid">
+              <div class="field">
+                <label class="field-label" for="inp-first">Your name</label>
+                <input class="field-control" id="inp-first" name="name" type="text" autocomplete="name" placeholder="Full name" required>
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="inp-service">Session type</label>
+                <select class="field-control field-control--select" id="inp-service" name="session" required>
+                  <option value="">Select a package</option>
+                  <option value="1 Hour Session">1 Hour Session</option>
+                  <option value="2 Hour Session">2 Hour Session</option>
+                  <option value="Premium 10 Photos">Premium 10 Photos</option>
+                  <option value="Premium 15 Photos">Premium 15 Photos</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="inp-date">Preferred date</label>
+                <input class="field-control" type="date" id="inp-date" name="date" required>
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="inp-time">Preferred time (Lefkoşa)</label>
+                <select class="field-control field-control--select" id="inp-time" name="time" required>
+                  <option value="">Select a time</option>
+                  <option>9:00 AM</option>
+                  <option>10:00 AM</option>
+                  <option>11:00 AM</option>
+                  <option>12:00 PM</option>
+                  <option>1:00 PM</option>
+                  <option>2:00 PM</option>
+                  <option>3:00 PM</option>
+                  <option>4:00 PM</option>
+                  <option>5:00 PM</option>
+                  <option>6:00 PM</option>
+                  <option>7:00 PM</option>
+                  <option>8:00 PM</option>
+                  <option>9:00 PM</option>
+                  <option>10:00 PM</option>
+                  <option>11:00 PM</option>
+                </select>
+              </div>
+
+              <div class="field field--full">
+                <label class="field-label" for="inp-msg">Tell me about your shoot <span class="field-optional">(optional)</span></label>
+                <textarea class="field-control field-control--textarea" id="inp-msg" name="notes" placeholder="Mood, outfit changes, location ideas, or anything you’d like me to know"></textarea>
+              </div>
+            </div>
+
+            <div class="console-summary" id="console-summary" aria-live="polite">
+              <span class="console-summary__label">BRIEF</span>
+              <span class="console-summary__value" id="console-summary-text">Select a session, date &amp; time to prepare your WhatsApp brief</span>
+            </div>
+
+            <button type="submit" class="btn btn--safelight btn--full" data-magnetic data-cursor-hover="SEND">
+              <span>Continue to WhatsApp</span>
+              <span class="btn__arrow" aria-hidden="true">↗</span>
+            </button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         06 · DARKROOM INSTAGRAM SHOWCASE
+         ================================================================ -->
+    <section class="section section--instagram" id="instagram" aria-labelledby="instagram-title">
+      <div class="container">
+        <div class="ig-showcase spotlight-card" data-reveal>
+          <div class="ig-showcase__copy">
+            <p class="eyebrow">05 · Live Feed · @shot_by_flirt</p>
+            <h2 class="section-title" id="instagram-title">Find us on <em>Instagram.</em></h2>
+            <p class="section-lead">New editorial frames, studio lighting tests, and fresh client stories straight from Lefkoşa.</p>
+            <div class="ig-showcase__actions">
+              <a class="btn btn--glass" href="https://instagram.com/shot_by_flirt" target="_blank" rel="noopener" data-magnetic data-cursor-hover="FOLLOW">
+                <svg class="ig-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2.5" y="2.5" width="19" height="19" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4.2"></circle>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+                </svg>
+                <span>Follow @shot_by_flirt</span>
+                <span class="btn__arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <a class="ig-strip" href="https://instagram.com/shot_by_flirt" target="_blank" rel="noopener" aria-label="View @shot_by_flirt photography feed on Instagram" data-cursor-hover="IG ↗">
+            <span class="ig-strip__frame">
+              <img src="portrait1-480.webp" alt="" width="480" height="640" loading="lazy" decoding="async">
+              <span class="ig-strip__code">FLIRT · 01A</span>
+            </span>
+            <span class="ig-strip__frame">
+              <img src="portrait4-480.webp" alt="" width="480" height="640" loading="lazy" decoding="async">
+              <span class="ig-strip__code">FLIRT · 02A</span>
+            </span>
+            <span class="ig-strip__frame">
+              <img src="portrait3-480.webp" alt="" width="480" height="640" loading="lazy" decoding="async">
+              <span class="ig-strip__code">FLIRT · 03A</span>
+            </span>
+            <span class="ig-strip__frame">
+              <img src="portrait6-480.webp" alt="" width="480" height="640" loading="lazy" decoding="async">
+              <span class="ig-strip__code">FLIRT · 04A</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Architectural Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home" aria-label="FlirtCity Photography home">
+        <span class="brand__frame brand__frame--sm" aria-hidden="true">
+          <img class="brand__mark" src="logo-small.webp" alt="" width="34" height="34" loading="lazy" decoding="async">
+        </span>
+        <span class="brand__lockup">
+          <span class="brand__name">FlirtCity</span>
+          <span class="brand__loc">SHOTBYFLIRT.COM</span>
+        </span>
+      </a>
+
+      <ul class="footer-links">
         <li><a href="#gallery">Portfolio</a></li>
-        <li><a href="#services">Sessions</a></li>
-        <li><a href="#pricing">Packages</a></li>
+        <li><a href="#packages">Sessions</a></li>
         <li><a href="#reviews">Reviews</a></li>
         <li><a href="#instagram">Instagram</a></li>
+        <li><a href="#booking">Book</a></li>
       </ul>
-      <a class="nav-book btn-primary" href="#booking" aria-label="Book a session"><span class="long-book-label">Book a session</span><span class="short-book-label">Book</span><span aria-hidden="true">↗</span></a>
-      <button type="button" class="menu-toggle circle-btn" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span aria-hidden="true">☰</span></button>
+
+      <p class="footer-copy">© 2026 FlirtCity Photography · Lefkoşa</p>
     </div>
-    <div class="mobile-menu" id="mobile-menu" hidden>
-    <a href="#gallery">Portfolio</a>
-    <a href="#services">Sessions</a>
-    <a href="#pricing">Packages</a>
-    <a href="#reviews">Reviews</a>
-    <a href="#instagram">Instagram</a>
-    </div>
-  </nav>
-</header>
-<main id="main">
-  <section class="hero" id="home" aria-labelledby="hero-title">
-    <div class="hero-backdrop" aria-hidden="true">
-      <div class="hero-filmstrip">
-        <div class="hero-slide"><img src="portrait1-480.webp" srcset="portrait1-480.webp 480w, portrait1-960.webp 960w" sizes="(max-width: 820px) 100vw, 75vw" alt="" decoding="async" fetchpriority="high"></div>
-        <div class="hero-slide"><img src="portrait6-480.webp" srcset="portrait6-480.webp 480w, portrait6-960.webp 960w" sizes="(max-width: 820px) 100vw, 75vw" alt="" decoding="async"></div>
-        <div class="hero-slide"><img src="portrait1-480.webp" srcset="portrait1-480.webp 480w, portrait1-960.webp 960w" sizes="(max-width: 820px) 100vw, 75vw" alt="" decoding="async"></div>
+  </footer>
+
+  <!-- Cinematic Full-Screen Lightbox Dialog -->
+  <dialog class="lightbox" id="lightbox" aria-label="Portfolio photo viewer">
+    <div class="lightbox__bar">
+      <div class="lightbox__meta">
+        <span class="mono-tag" id="lightbox-counter" role="status" aria-live="polite">01 / 06</span>
+        <span class="hud-sep" aria-hidden="true">·</span>
+        <span class="lightbox__title" id="lightbox-title">NOCTURNE I · 85MM · ƒ/1.4</span>
+      </div>
+      <div class="lightbox__bar-right">
+        <span class="lightbox__res" id="lightbox-res" aria-hidden="true">RAW 3888×5184</span>
+        <span class="lightbox__hint" aria-hidden="true">ESC · ← →</span>
+        <button type="button" class="icon-btn lightbox__close" id="gallery-close" aria-label="Close photo viewer" autofocus>×</button>
       </div>
     </div>
-    <div class="hero-inner">
-      <div class="hero-copy">
-        <p class="eyebrow">Photography studio · Lefkoşa</p>
-        <h1 class="hero-title" id="hero-title">FlirtCity<br><em>Photography</em></h1>
-        <p class="hero-sub">Portraits and editorial photography that capture your most radiant self.</p>
-        <div class="hero-cta">
-          <a class="btn-primary" href="#gallery">Explore the portfolio <span aria-hidden="true">↓</span></a>
-          <a class="btn-ghost" href="#booking">Book a session <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
+
+    <div class="lightbox__stage" id="lightbox-stage">
+      <button type="button" class="icon-btn lightbox__nav lightbox__nav--prev" id="gallery-prev" aria-label="Previous photograph">←</button>
+      <figure class="lightbox__figure" id="lightbox-figure">
+        <img class="lightbox__img" id="lightbox-img" alt="">
+      </figure>
+      <button type="button" class="icon-btn lightbox__nav lightbox__nav--next" id="gallery-next" aria-label="Next photograph">→</button>
     </div>
-  </section>
-  <section class="page-section" id="gallery">
-    <div class="section-inner">
-      <div class="section-heading gallery-heading">
-        <div class="gallery-intro">
-          <h2 class="section-title" id="gallery-title">Selected <em>work.</em></h2>
-        </div>
-        <div class="gallery-toolbar">
-          <p>Portraits, editorial work, and intimate sessions.</p>
-          <div class="gallery-view-switch" role="group" aria-label="Portfolio view" hidden>
-            <button type="button" id="view-story" aria-pressed="false" aria-controls="gallery-story">Scroll view</button>
-            <button type="button" id="view-grid" aria-pressed="true" aria-controls="gallery-grid">Grid view</button>
-          </div>
-        </div>
-      </div>
-      <div class="gallery-story" id="gallery-story" hidden>
-        <div class="gallery-stage" role="region" aria-label="Scroll through selected photographs">
-          <div class="gallery-scene">
-            <div class="gallery-planes"></div>
-          </div>
-          <div class="gallery-stage-footer">
-            <div class="gallery-progress" aria-hidden="true"></div>
-            <div class="gallery-stage-controls">
-              <button type="button" class="circle-btn" id="story-prev" aria-label="Previous gallery photo">←</button>
-              <span class="gallery-story-count" aria-live="off"></span>
-              <button type="button" class="circle-btn" id="story-next" aria-label="Next gallery photo">→</button>
-            </div>
-            <button type="button" class="gallery-grid-shortcut" id="story-grid" aria-controls="gallery-grid">View grid</button>
-          </div>
-        </div>
-      </div>
-      <div class="gallery-grid" id="gallery-grid">
-      <button type="button" class="gallery-item" aria-label="Enlarge portfolio photograph 1"><img src="portrait1-480.webp" srcset="portrait1-480.webp 480w, portrait1-960.webp 960w" sizes="(max-width: 820px) 70vw, 46vw" data-full="portrait1.jpg" alt="Portfolio photograph 1 by FlirtCity Photography" loading="lazy" decoding="async"><span class="gallery-open" aria-hidden="true">↗</span></button>
-      <button type="button" class="gallery-item" aria-label="Enlarge portfolio photograph 2"><img src="portrait2-480.webp" srcset="portrait2-480.webp 480w, portrait2-960.webp 960w" sizes="(max-width: 820px) 70vw, 46vw" data-full="portrait2.jpg" alt="Portfolio photograph 2 by FlirtCity Photography" loading="lazy" decoding="async"><span class="gallery-open" aria-hidden="true">↗</span></button>
-      <button type="button" class="gallery-item" aria-label="Enlarge portfolio photograph 3"><img src="portrait3-480.webp" srcset="portrait3-480.webp 480w, portrait3-960.webp 960w" sizes="(max-width: 820px) 70vw, 46vw" data-full="portrait3.jpg" alt="Portfolio photograph 3 by FlirtCity Photography" loading="lazy" decoding="async"><span class="gallery-open" aria-hidden="true">↗</span></button>
-      <button type="button" class="gallery-item" aria-label="Enlarge portfolio photograph 4"><img src="portrait4-480.webp" srcset="portrait4-480.webp 480w, portrait4-960.webp 960w" sizes="(max-width: 820px) 70vw, 46vw" data-full="portrait4.jpg" alt="Portfolio photograph 4 by FlirtCity Photography" loading="lazy" decoding="async"><span class="gallery-open" aria-hidden="true">↗</span></button>
-      <button type="button" class="gallery-item" aria-label="Enlarge portfolio photograph 5"><img src="portrait5-480.webp" srcset="portrait5-480.webp 480w, portrait5-960.webp 960w" sizes="(max-width: 820px) 70vw, 46vw" data-full="portrait5.jpg" alt="Portfolio photograph 5 by FlirtCity Photography" loading="lazy" decoding="async"><span class="gallery-open" aria-hidden="true">↗</span></button>
-      <button type="button" class="gallery-item" aria-label="Enlarge portfolio photograph 6"><img src="portrait6-480.webp" srcset="portrait6-480.webp 480w, portrait6-960.webp 960w" sizes="(max-width: 820px) 70vw, 46vw" data-full="portrait6.jpg" alt="Portfolio photograph 6 by FlirtCity Photography" loading="lazy" decoding="async"><span class="gallery-open" aria-hidden="true">↗</span></button>
-      </div>
-    </div>
-  </section>
-<section class="page-section depth-section" id="services">
-  <div class="section-inner">
-    <div class="section-heading">
-      <h2 class="section-title">Find your <em>session.</em></h2>
-    </div>
-    <div class="services-grid">
-      <div class="service-card">
-        <span class="service-aperture" aria-hidden="true"></span>
-          <h3 class="service-name">1 Hour Session</h3>
-        <p class="service-desc">A focused shoot packed into one golden hour. Perfect for portraits, headshots, or a quick content refresh. Includes 8 beautifully edited photos of your choice.</p>
-        <div class="service-footer">
-          <a class="service-btn" href="#booking" data-package="1 Hour Session">Book this session <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-      <div class="service-card">
-        <span class="service-aperture" aria-hidden="true"></span>
-          <h3 class="service-name">2 Hour Session</h3>
-        <p class="service-desc">More time, more looks, more magic. Ideal for multiple outfits or a relaxed creative shoot. Includes 8 beautifully edited photos of your choice.</p>
-        <div class="service-footer">
-          <a class="service-btn" href="#booking" data-package="2 Hour Session">Book this session <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-      <div class="service-card">
-        <span class="service-aperture" aria-hidden="true"></span>
-          <h3 class="service-name">Premium 10</h3>
-        <p class="service-desc">Step it up with 10 premium edited photos. More variety, more expression — ideal for models, creatives, and anyone who wants a fuller gallery.</p>
-        <div class="service-footer">
-          <a class="service-btn" href="#booking" data-package="Premium 10 Photos">Book this session <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-      <div class="service-card">
-        <span class="service-aperture" aria-hidden="true"></span>
-          <h3 class="service-name">Premium 15</h3>
-        <p class="service-desc">The ultimate collection — 15 premium edited photos for maximum versatility. Best for brands, influencers, and anyone who wants to show every side of themselves.</p>
-        <div class="service-footer">
-          <a class="service-btn" href="#booking" data-package="Premium 15 Photos">Book this session <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<section class="page-section depth-section" id="pricing">
-  <div class="section-inner">
-    <div class="section-heading">
-      <h2 class="section-title">Compare <em>packages.</em></h2>
-      <p>Every package includes professional editing and my full creative attention. Contact me for pricing details.</p>
-    </div>
-    <div class="pricing-grid">
-      <div class="pricing-plan">
-        <h3 class="plan-name">1 Hour</h3>
-        <div class="plan-tagline">Quick &amp; stunning shoot</div>
-        <div class="plan-enquire">Contact for pricing</div>
-        <div class="plan-duration">1-hour session</div>
-        <ul class="plan-features"><li>8 edited photos of your choice</li><li>1 location</li><li>Professional editing</li><li>Digital delivery</li><li class="no">Extra edited photos</li></ul>
-        <a class="plan-cta" href="#booking" data-package="1 Hour Session">Book now <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="pricing-plan featured">
-        <h3 class="plan-name">2 Hours</h3>
-        <div class="plan-tagline">More looks, more magic</div>
-        <div class="plan-enquire">Contact for pricing</div>
-        <div class="plan-duration">2-hour session</div>
-        <ul class="plan-features"><li>8 edited photos of your choice</li><li>Ideal for birthdays / dinner</li><li>Professional editing</li><li>Digital delivery</li><li class="no">Extra edited photos</li></ul>
-        <a class="plan-cta" href="#booking" data-package="2 Hour Session">Book now <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="pricing-plan">
-        <h3 class="plan-name">Premium 10</h3>
-        <div class="plan-tagline">Bigger gallery, bolder you</div>
-        <div class="plan-enquire">Contact for pricing</div>
-        <div class="plan-duration">10 edited photos</div>
-        <ul class="plan-features"><li>10 edited photos of your choice</li><li>Flexible locations</li><li>Premium editing</li><li>Digital delivery</li><li>Great for models &amp; brands</li></ul>
-        <a class="plan-cta" href="#booking" data-package="Premium 10 Photos">Book now <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="pricing-plan">
-        <h3 class="plan-name">Premium 15</h3>
-        <div class="plan-tagline">The ultimate collection</div>
-        <div class="plan-enquire">Contact for pricing</div>
-        <div class="plan-duration">15 edited photos</div>
-        <ul class="plan-features"><li>15 edited photos of your choice</li><li>Flexible locations</li><li>Premium editing</li><li>Digital delivery</li><li>Best for influencers &amp; content</li></ul>
-        <a class="plan-cta" href="#booking" data-package="Premium 15 Photos">Book now <span aria-hidden="true">↗</span></a>
-      </div>
-    </div>
-  </div>
-</section>
-  <section class="page-section depth-section" id="booking">
-    <div class="section-inner booking-wrap">
-      <div class="booking-info">
-        <h2 class="section-title">Book your <em>session.</em></h2>
-        <p>Choose a package and your preferred date and time. I’ll confirm availability within 24 hours.</p>
-        <p>A 30% deposit secures your booking. The remainder is due on the day of your session. Clients cover transportation both ways.</p>
-        <div class="booking-contact">
-          <div class="contact-text"><strong>Phone / WhatsApp</strong><a href="tel:+905338473380">+90 (533) 847-3380</a></div>
-          <div class="contact-text"><strong>Email</strong><a href="mailto:flirtcityphotography@gmail.com">flirtcityphotography@gmail.com</a></div>
-          <div class="contact-text"><strong>Location</strong>Lefkoşa</div>
-        </div>
-        <div class="booking-prints" aria-hidden="true">
-            <img src="portrait2-480.webp" srcset="portrait2-480.webp 480w, portrait2-960.webp 960w" sizes="180px" alt="" loading="lazy" decoding="async">
-            <img src="portrait4-480.webp" srcset="portrait4-480.webp 480w, portrait4-960.webp 960w" sizes="180px" alt="" loading="lazy" decoding="async">
-          </div>
-      </div>
-      <form class="booking-form" id="booking-form">
-        <h3 class="form-title">Request a booking</h3>
-        <div class="form-group">
-          <label class="form-label" for="inp-first">Your name</label>
-          <input class="form-input" id="inp-first" name="name" type="text" autocomplete="name" required>
-        </div>
-        <div class="form-group">
-          <label class="form-label" for="inp-service">Session type</label>
-          <select class="form-select" id="inp-service" name="session" required>
-            <option value="">Select a package</option>
-            <option>1 Hour Session</option>
-            <option>2 Hour Session</option>
-            <option>Premium 10 Photos</option>
-            <option>Premium 15 Photos</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label class="form-label" for="inp-date">Preferred date</label>
-          <input class="form-input" type="date" id="inp-date" name="date" required>
-        </div>
-        <div class="form-group">
-          <label class="form-label" for="inp-time">Preferred time in Lefkoşa</label>
-          <select class="form-select" id="inp-time" name="time" required>
-            <option value="">Select a time</option>
-            <option>9:00 AM</option>
-            <option>10:00 AM</option>
-            <option>11:00 AM</option>
-            <option>12:00 PM</option>
-            <option>1:00 PM</option>
-            <option>2:00 PM</option>
-            <option>3:00 PM</option>
-            <option>4:00 PM</option>
-            <option>5:00 PM</option>
-            <option>6:00 PM</option>
-            <option>7:00 PM</option>
-            <option>8:00 PM</option>
-            <option>9:00 PM</option>
-            <option>10:00 PM</option>
-            <option>11:00 PM</option>
-          </select>
-        </div>
-        <div class="form-group form-wide">
-          <label class="form-label" for="inp-msg">Tell me about your shoot <span style="color:var(--muted)">(optional)</span></label>
-          <textarea class="form-textarea" id="inp-msg" name="notes" placeholder="Mood, location, or anything you’d like me to know"></textarea>
-        </div>
-        <button type="submit" class="form-submit">Continue to WhatsApp <span aria-hidden="true">↗</span></button>
-        <p class="form-status" id="form-status" role="status"></p>
-      </form>
-    </div>
-  </section>
-<section class="page-section depth-section" id="reviews">
-  <div class="section-inner">
-    <div class="section-heading">
-      <h2 class="section-title">What clients <em>say.</em></h2>
-    </div>
-    <div class="reviews-grid">
-      <div class="review-card"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">Working with FlirtCity Photography was an absolute dream. She made me feel so comfortable in front of the camera — the final images were beyond anything I could have imagined. Pure magic.</p><div class="review-author"><div class="author-avatar">S</div><div><div class="author-name">Sofia M.</div><div class="author-date">Portrait Session · October 2025</div></div></div></div>
-      <div class="review-card"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">Our wedding shoot was everything. FlirtCity Photography captured moments we didn't even realise were happening. Every photo tells our story perfectly. We'll be back for our anniversary!</p><div class="review-author"><div class="author-avatar">F</div><div><div class="author-name">Frederick &amp; Lena</div><div class="author-date">Couples Session · March 2026</div></div></div></div>
-      <div class="review-card"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">The brand shoot exceeded all expectations. FlirtCity understood our aesthetic immediately and delivered a cohesive gallery that transformed our entire social media presence.</p><div class="review-author"><div class="author-avatar">A</div><div><div class="author-name">Aisha K.</div><div class="author-date">Brand Session · December 2025</div></div></div></div>
-      <div class="review-card"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">I was nervous about my first professional shoot but FlirtCity's calm energy and creative direction made the whole experience feel natural. I finally love photos of myself!</p><div class="review-author"><div class="author-avatar">R</div><div><div class="author-name">Rachel T.</div><div class="author-date">Graduation Session · January 2026</div></div></div></div>
-      <div class="review-card"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">Hired FlirtCity Photography for our event. She was discreet, professional, and captured everything beautifully. Turnaround was fast and the gallery was stunning.</p><div class="review-author"><div class="author-avatar">N</div><div><div class="author-name">Nour &amp; Michael</div><div class="author-date">Event Coverage · February 2026</div></div></div></div>
-      <div class="review-card"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">The editorial shoot we did together was a full creative collaboration. FlirtCity brought ideas I hadn't thought of, and the final images are genuinely gallery-worthy. 10/10.</p><div class="review-author"><div class="author-avatar">M</div><div><div class="author-name">Marco L.</div><div class="author-date">Editorial Session · November 2025</div></div></div></div>
-    </div>
-  </div>
-</section>
-<section class="page-section depth-section" id="instagram">
-  <div class="section-inner instagram-stage">
-    <div class="instagram-copy">
-      <div class="section-heading">
-        <h2 class="section-title">Find us on <em>Instagram.</em></h2>
-      </div>
-      <div class="ig-follow-wrap">
-        <a class="ig-follow" href="https://instagram.com/shot_by_flirt" target="_blank" rel="noopener">
-          <span class="ig-badge" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></span>
-          Follow @shot_by_flirt
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-</main>
-<footer class="site-footer">
-  <div class="footer-inner">
-    <a class="brand" href="#home" aria-label="FlirtCity Photography home"><img src="logo-small.webp" alt="" width="42" height="42"><span>FlirtCity</span></a>
-    <ul class="footer-links"><li><a href="#gallery">Portfolio</a></li><li><a href="#services">Sessions</a></li><li><a href="#pricing">Packages</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#instagram">Instagram</a></li><li><a href="#booking">Book</a></li></ul>
-    <p class="footer-copy">© 2026 FlirtCity Photography</p>
-  </div>
-</footer>
-<dialog class="lightbox-overlay" id="lightbox" aria-label="Portfolio photo viewer">
-  <button type="button" class="circle-btn lightbox-close" id="gallery-close" aria-label="Close photo viewer" autofocus>×</button>
-  <button type="button" class="circle-btn lightbox-prev" id="gallery-prev" aria-label="Previous photograph">←</button>
-  <div class="lightbox-img-wrap"><img id="lightbox-img" alt=""></div>
-  <button type="button" class="circle-btn lightbox-next" id="gallery-next" aria-label="Next photograph">→</button>
-  <p class="lightbox-counter" role="status"></p>
-</dialog>
-<a class="wa-float" aria-label="Chat on WhatsApp" href="https://wa.me/905338473380?text=Hi%20love%20%F0%9F%92%95%20thank%20you%20for%20reaching%20out!%0AWe%20offer%20luxury%20photoshoot%20sessions%20tailored%20to%20make%20you%20feel%20confident%20and%20beautiful%20%E2%9C%A8%0APlease%20let%20me%20know%3A%0A%E2%80%A2%20Preferred%20date%0A%E2%80%A2%20Type%20of%20shoot%20(birthday%2C%20casual%2C%20etc.)%0AI%27ll%20send%20you%20the%20full%20package%20details%20%F0%9F%92%8C" target="_blank" rel="noopener">
-  <svg aria-hidden="true" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.492.648 4.832 1.784 6.864L2 30l7.352-1.76A13.94 13.94 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm0 25.5a11.44 11.44 0 01-5.832-1.592l-.416-.248-4.36 1.044 1.076-4.248-.272-.432A11.44 11.44 0 014.5 16C4.5 9.648 9.648 4.5 16 4.5S27.5 9.648 27.5 16 22.352 27.5 16 27.5zm6.276-8.548c-.344-.172-2.032-1.004-2.348-1.116-.316-.116-.548-.172-.776.172-.228.344-.888 1.116-1.088 1.348-.2.228-.396.256-.74.084-.344-.172-1.452-.536-2.764-1.708-1.02-.912-1.712-2.04-1.912-2.384-.2-.344-.02-.528.148-.7.152-.152.344-.396.516-.596.172-.2.228-.344.344-.572.116-.228.056-.428-.028-.6-.084-.172-.776-1.872-1.064-2.564-.28-.672-.564-.58-.776-.592l-.66-.012c-.228 0-.596.084-.908.428-.312.344-1.192 1.164-1.192 2.836 0 1.672 1.22 3.288 1.392 3.516.172.228 2.404 3.672 5.824 5.148.816.352 1.452.564 1.948.72.82.26 1.564.224 2.152.136.656-.1 2.032-.832 2.32-1.636.288-.804.288-1.492.2-1.636-.084-.144-.312-.228-.656-.4z"/></svg>
-</a>
-<script>
-const gallery = [...document.querySelectorAll('.gallery-item')];
-const dialog = document.querySelector('#lightbox');
-const fullPhoto = document.querySelector('#lightbox-img');
-const lightboxCount = document.querySelector('.lightbox-counter');
-const motion = matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
-let currentPhoto = 0;
+  </dialog>
 
-function wrapIndex(index) {
-  return (index + gallery.length) % gallery.length;
-}
+  <!-- VisualViewport-safe Floating WhatsApp Action -->
+  <a class="wa-float" aria-label="Chat on WhatsApp" data-cursor-hover="CHAT" href="https://wa.me/905338473380?text=Hi%20love%20%F0%9F%92%95%20thank%20you%20for%20reaching%20out!%0AWe%20offer%20luxury%20photoshoot%20sessions%20tailored%20to%20make%20you%20feel%20confident%20and%20beautiful%20%E2%9C%A8%0APlease%20let%20me%20know%3A%0A%E2%80%A2%20Preferred%20date%0A%E2%80%A2%20Type%20of%20shoot%20(birthday%2C%20casual%2C%20etc.)%0AI%27ll%20send%20you%20the%20full%20package%20details%20%F0%9F%92%8C" target="_blank" rel="noopener">
+    <span class="wa-float__pulse" aria-hidden="true"></span>
+    <svg aria-hidden="true" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 2C8.268 2 2 8.268 2 16c0 2.492.648 4.832 1.784 6.864L2 30l7.352-1.76A13.94 13.94 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm0 25.5a11.44 11.44 0 01-5.832-1.592l-.416-.248-4.36 1.044 1.076-4.248-.272-.432A11.44 11.44 0 014.5 16C4.5 9.648 9.648 4.5 16 4.5S27.5 9.648 27.5 16 22.352 27.5 16 27.5zm6.276-8.548c-.344-.172-2.032-1.004-2.348-1.116-.316-.116-.548-.172-.776.172-.228.344-.888 1.116-1.088 1.348-.2.228-.396.256-.74.084-.344-.172-1.452-.536-2.764-1.708-1.02-.912-1.712-2.04-1.912-2.384-.2-.344-.02-.528.148-.7.152-.152.344-.396.516-.596.172-.2.228-.344.344-.572.116-.228.056-.428-.028-.6-.084-.172-.776-1.872-1.064-2.564-.28-.672-.564-.58-.776-.592l-.66-.012c-.228 0-.596.084-.908.428-.312.344-1.192 1.164-1.192 2.836 0 1.672 1.22 3.288 1.392 3.516.172.228 2.404 3.672 5.824 5.148.816.352 1.452.564 1.948.72.82.26 1.564.224 2.152.136.656-.1 2.032-.832 2.32-1.636.288-.804.288-1.492.2-1.636-.084-.144-.312-.228-.656-.4z"/></svg>
+  </a>
 
-function showPhoto(index) {
-  currentPhoto = wrapIndex(index);
-  const source = gallery[currentPhoto].querySelector('img');
-  fullPhoto.src = source.dataset.full;
-  fullPhoto.alt = source.alt;
-  lightboxCount.textContent = (currentPhoto + 1) + ' / ' + gallery.length;
-}
-
-function openGallery(index) {
-  showPhoto(index);
-  dialog.showModal();
-}
-
-gallery.forEach((photo, i) => photo.addEventListener('click', () => openGallery(i)));
-document.querySelector('#gallery-prev').addEventListener('click', () => showPhoto(currentPhoto - 1));
-document.querySelector('#gallery-next').addEventListener('click', () => showPhoto(currentPhoto + 1));
-document.querySelector('#gallery-close').addEventListener('click', () => dialog.close());
-
-function addArrowNavigation(container, go) {
-  container.addEventListener('keydown', event => {
-    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
-    event.preventDefault();
-    go(event.key === 'ArrowLeft' ? -1 : 1);
-  });
-}
-
-function addSwipe(container, go) {
-  let start;
-  container.addEventListener('touchstart', event => {
-    const { clientX, clientY } = event.touches[0];
-    start = { x: clientX, y: clientY };
-  }, { passive: true });
-  container.addEventListener('touchend', event => {
-    if (!start) return;
-    const { clientX, clientY } = event.changedTouches[0];
-    const x = start.x - clientX;
-    const y = start.y - clientY;
-    if (Math.abs(x) > 48 && Math.abs(x) > Math.abs(y) * 1.35) go(Math.sign(x));
-    start = undefined;
-  }, { passive: true });
-}
-
-addArrowNavigation(dialog, direction => showPhoto(currentPhoto + direction));
-addSwipe(dialog, direction => showPhoto(currentPhoto + direction));
-
-function addTilt(surface, target, degrees) {
-  function reset() {
-    target.style.removeProperty('--pitch');
-    target.style.removeProperty('--yaw');
-  }
-
-  surface.addEventListener('pointermove', event => {
-    if (!motion.matches || event.pointerType !== 'mouse') return;
-    const box = surface.getBoundingClientRect();
-    const x = (event.clientX - box.left) / box.width - .5;
-    const y = (event.clientY - box.top) / box.height - .5;
-    target.style.setProperty('--pitch', (-y * degrees).toFixed(1) + 'deg');
-    target.style.setProperty('--yaw', (x * degrees).toFixed(1) + 'deg');
-  });
-  surface.addEventListener('pointerleave', reset);
-  motion.addEventListener('change', reset);
-}
-
-gallery.forEach(photo => addTilt(photo, photo, 11));
-document.querySelectorAll('.service-card, .pricing-plan, .review-card').forEach(card => addTilt(card, card, 13));
-
-const menuToggle = document.querySelector('#menu-toggle');
-const menu = document.querySelector('#mobile-menu');
-function setMenu(open) {
-  menu.hidden = !open;
-  menuToggle.setAttribute('aria-expanded', String(open));
-  menuToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-}
-menuToggle.addEventListener('click', () => setMenu(menu.hidden));
-menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && !menu.hidden && !dialog.open) {
-    setMenu(false);
-    menuToggle.focus();
-  }
-});
-
-const form = document.querySelector('#booking-form');
-const dateInput = document.querySelector('#inp-date');
-const status = document.querySelector('#form-status');
-const dateInLefkosa = new Intl.DateTimeFormat('en-CA', {
-  timeZone: 'Asia/Nicosia', year: 'numeric', month: '2-digit', day: '2-digit'
-});
-function today() {
-  const parts = Object.fromEntries(dateInLefkosa.formatToParts().map(({ type, value }) => [type, value]));
-  return [parts.year, parts.month, parts.day].join('-');
-}
-dateInput.min = today();
-dateInput.addEventListener('focus', () => { dateInput.min = today(); });
-
-document.querySelectorAll('[data-package]').forEach(link => {
-  link.addEventListener('click', () => {
-    document.querySelector('#inp-service').value = link.dataset.package;
-  });
-});
-
-form.addEventListener('submit', event => {
-  event.preventDefault();
-  const fields = new FormData(form);
-  const name = fields.get('name').trim();
-  if (!name) {
-    status.textContent = 'Enter your name to continue.';
-    form.elements.namedItem('name').focus();
-    return;
-  }
-  dateInput.min = today();
-  if (!form.reportValidity()) return;
-  const date = new Intl.DateTimeFormat('en', {
-    dateStyle: 'long', timeZone: 'UTC'
-  }).format(new Date(fields.get('date') + 'T12:00:00Z'));
-  const notes = fields.get('notes').trim();
-  const text = [
-    'Hi love 💕 thank you for reaching out!',
-    'We offer luxury photoshoot sessions tailored to make you feel confident and beautiful ✨',
-    '',
-    'Booking details:',
-    '👤 Name: ' + name,
-    '🎯 Session: ' + fields.get('session'),
-    '📅 Date: ' + date,
-    '⏰ Time: ' + fields.get('time') + ' (Lefkoşa)',
-    ...(notes ? ['', '💬 Notes: ' + notes] : []),
-    '',
-    "I'll send you the full package details 💌"
-  ].join('\n');
-  const url = new URL(document.querySelector('.wa-float').href);
-  url.searchParams.set('text', text);
-  window.open(url.href, '_blank', 'noopener');
-  status.textContent = 'Review and send your request in WhatsApp.';
-});
-
-function initScrollGallery() {
-  const grid = document.querySelector('#gallery-grid');
-  const story = document.querySelector('#gallery-story');
-  const stage = story.querySelector('.gallery-stage');
-  const planes = story.querySelector('.gallery-planes');
-  const progress = story.querySelector('.gallery-progress');
-  const count = story.querySelector('.gallery-story-count');
-  const previous = story.querySelector('#story-prev');
-  const next = story.querySelector('#story-next');
-  const heading = document.querySelector('#gallery-title');
-  const siteNav = document.querySelector('.site-nav');
-  const viewStory = document.querySelector('#view-story');
-  const viewGrid = document.querySelector('#view-grid');
-  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  const lastIndex = gallery.length - 1;
-  let activeIndex = -1;
-  let lastPosition = -1;
-  let frameRequest = 0;
-
-  const steps = gallery.map(() => {
-    const mark = document.createElement('span');
-    progress.append(mark);
-    return mark;
-  });
-
-  const shots = gallery.map((item, index) => {
-    const shot = document.createElement('button');
-    shot.type = 'button';
-    shot.className = 'gallery-shot';
-    shot.inert = true;
-    shot.setAttribute('aria-label', item.getAttribute('aria-label'));
-    const photo = item.querySelector('img').cloneNode();
-    photo.alt = '';
-    shot.append(photo);
-    shot.addEventListener('click', () => openGallery(index));
-    planes.append(shot);
-    return shot;
-  });
-
-  function geometry() {
-    const top = parseFloat(getComputedStyle(stage).top);
-    const travel = Math.max(1, story.offsetHeight - stage.offsetHeight);
-    return { top, travel, offset: story.getBoundingClientRect().top };
-  }
-
-  function render() {
-    frameRequest = 0;
-    if (story.hidden) return;
-    const { top, travel, offset } = geometry();
-    const rawPosition = Math.min(lastIndex, Math.max(0, (top - offset) / travel * lastIndex));
-    const position = reducedMotion.matches ? Math.round(rawPosition) : rawPosition;
-    if (Math.abs(position - lastPosition) < .001) return;
-    lastPosition = position;
-    const index = Math.round(position);
-    const activeChanged = index !== activeIndex;
-    const focusWasOnPhoto = activeChanged && shots[activeIndex] === document.activeElement;
-
-    shots.forEach((shot, i) => {
-      const delta = i - position;
-      const distance = Math.abs(delta);
-      const isCurrent = index === i;
-      const visible = reducedMotion.matches ? isCurrent : distance < 2.05;
-      shot.toggleAttribute('data-in-range', visible);
-      if (activeChanged) {
-        shot.toggleAttribute('data-current', isCurrent);
-        shot.inert = !isCurrent;
-      }
-      if (visible) {
-        shot.style.setProperty('--story-x', (delta * 54).toFixed(2) + '%');
-        shot.style.setProperty('--story-z', (122 - distance * 188).toFixed(2) + 'px');
-        shot.style.setProperty('--story-yaw', (-delta * 24).toFixed(2) + 'deg');
-        shot.style.setProperty('--story-roll', (delta * 5).toFixed(2) + 'deg');
-        shot.style.setProperty('--story-opacity', Math.min(1, Math.max(0, (2.05 - distance) / .95)).toFixed(3));
-        shot.style.setProperty('--story-light', Math.max(.54, 1 - distance * .30).toFixed(3));
-      }
-    });
-
-    if (!activeChanged) return;
-    activeIndex = index;
-    count.textContent = (index + 1) + ' / ' + shots.length;
-    previous.setAttribute('aria-disabled', String(index === 0));
-    next.setAttribute('aria-disabled', String(index === lastIndex));
-    steps.forEach((step, i) => step.toggleAttribute('data-reached', i <= index));
-    if (focusWasOnPhoto) shots[index].focus({ preventScroll: true });
-  }
-
-  function queueRender() {
-    if (!story.hidden && !frameRequest) frameRequest = requestAnimationFrame(render);
-  }
-
-  function jump(direction) {
-    const target = Math.min(lastIndex, Math.max(0, activeIndex + direction));
-    if (target === activeIndex) return;
-    const { top, travel, offset } = geometry();
-    window.scrollTo({
-      top: Math.round(window.scrollY + offset - top + travel * target / lastIndex),
-      behavior: reducedMotion.matches ? 'instant' : 'smooth'
-    });
-  }
-
-  function chooseView(scrollView, returnToControls = false) {
-    const headingTop = heading.getBoundingClientRect().top + window.scrollY;
-    story.hidden = !scrollView;
-    grid.hidden = scrollView;
-    viewStory.setAttribute('aria-pressed', String(scrollView));
-    viewGrid.setAttribute('aria-pressed', String(!scrollView));
-    if (returnToControls) {
-      window.scrollTo({ top: headingTop - siteNav.offsetHeight - 18, behavior: 'instant' });
-      viewGrid.focus({ preventScroll: true });
-    }
-    if (scrollView) {
-      lastPosition = -1;
-      render();
-    }
-  }
-
-  story.style.setProperty('--story-steps', lastIndex);
-  viewStory.addEventListener('click', () => chooseView(true));
-  viewGrid.addEventListener('click', () => chooseView(false));
-  story.querySelector('#story-grid').addEventListener('click', () => chooseView(false, true));
-  previous.addEventListener('click', () => jump(-1));
-  next.addEventListener('click', () => jump(1));
-  addArrowNavigation(stage, jump);
-  window.addEventListener('scroll', queueRender, { passive: true });
-  window.addEventListener('resize', queueRender);
-  reducedMotion.addEventListener('change', () => {
-    lastPosition = -1;
-    queueRender();
-  });
-  document.querySelector('.gallery-view-switch').hidden = false;
-  chooseView(!reducedMotion.matches);
-}
-
-initScrollGallery();
-
-function initMobileCards() {
-  const phone = matchMedia('(max-width: 820px)');
-  const calm = matchMedia('(prefers-reduced-motion: reduce)');
-  const nav = document.querySelector('.nav-inner');
-  function measureNav() {
-    document.documentElement.style.setProperty('--nav-height', nav.offsetHeight + 'px');
-  }
-  measureNav();
-  if ('ResizeObserver' in window) new ResizeObserver(measureNav).observe(nav);
-  else window.addEventListener('resize', measureNav);
-
-  for (const [selector, label] of [
-    ['.services-grid', 'Sessions'],
-    ['.pricing-grid', 'Packages'],
-    ['.reviews-grid', 'Reviews']
-  ]) {
-    const track = document.querySelector(selector);
-    track.classList.add('mobile-rail');
-    track.setAttribute('role', 'region');
-    track.setAttribute('aria-label', label);
-    const slides = [...track.children].map(card => {
-      const slide = document.createElement('div');
-      slide.className = 'rail-slide';
-      card.before(slide);
-      slide.append(card);
-      return slide;
-    });
-    const controls = document.createElement('div');
-    controls.className = 'rail-controls';
-    controls.hidden = true;
-    controls.setAttribute('role', 'group');
-    controls.setAttribute('aria-label', label + ' browsing controls');
-    const back = document.createElement('button');
-    const forward = document.createElement('button');
-    const count = document.createElement('output');
-    count.setAttribute('aria-live', 'off');
-    for (const [button, symbol, direction] of [[back, '←', 'Previous'], [forward, '→', 'Next']]) {
-      button.type = 'button';
-      button.className = 'circle-btn';
-      button.textContent = symbol;
-      button.setAttribute('aria-label', direction + ' ' + label.toLowerCase() + ' card');
-    }
-    controls.append(back, count, forward);
-    track.before(controls);
-    let active = 0;
-    let requested = 0;
-    let rendered = -1;
-    let startPositions = [];
-
-    function paint() {
-      requested = 0;
-      if (!phone.matches) return;
-      const left = track.scrollLeft;
-      const width = track.clientWidth || 1;
-      let nearest = Infinity;
-      slides.forEach((slide, i) => {
-        const distance = startPositions[i] - left;
-        if (Math.abs(distance) < nearest) {
-          active = i;
-          nearest = Math.abs(distance);
-        }
-        const delta = Math.max(-1, Math.min(1, distance / width));
-        slide.style.setProperty('--rail-yaw', (calm.matches ? 0 : delta * -36).toFixed(2) + 'deg');
-        slide.style.setProperty('--rail-z', (calm.matches ? 0 : -Math.abs(delta) * 120).toFixed(2) + 'px');
-        slide.style.setProperty('--rail-origin', delta > 0 ? 'left' : 'right');
-      });
-      if (rendered === active) return;
-      rendered = active;
-      count.value = (active + 1) + ' / ' + slides.length;
-      back.setAttribute('aria-disabled', String(active === 0));
-      forward.setAttribute('aria-disabled', String(active === slides.length - 1));
-    }
-
-    function queuePaint() {
-      if (phone.matches && !requested) requested = requestAnimationFrame(paint);
-    }
-
-    function measure() {
-      controls.hidden = !phone.matches;
-      if (!phone.matches) return;
-      startPositions = slides.map(slide => slide.offsetLeft);
-      paint();
-    }
-
-    function move(direction) {
-      const target = Math.min(slides.length - 1, Math.max(0, active + direction));
-      if (target === active) return;
-      track.scrollTo({ left: startPositions[target], behavior: calm.matches ? 'instant' : 'smooth' });
-    }
-
-    back.addEventListener('click', () => move(-1));
-    forward.addEventListener('click', () => move(1));
-    addArrowNavigation(controls, move);
-    track.addEventListener('scroll', queuePaint, { passive: true });
-    if ('ResizeObserver' in window) new ResizeObserver(measure).observe(track);
-    else window.addEventListener('resize', measure);
-    phone.addEventListener('change', measure);
-    calm.addEventListener('change', queuePaint);
-    measure();
-  }
-}
-
-initMobileCards();
-
-// Keep the chat shortcut above browser controls when the visible viewport shrinks.
-function pinWhatsAppToVisibleViewport() {
-  const viewport = window.visualViewport;
-  if (!viewport) return;
-
-  const button = document.querySelector('.wa-float');
-  const root = document.documentElement;
-  let frame = 0;
-
-  function updatePosition() {
-    frame = 0;
-    const bottom = Math.max(0, root.clientHeight - viewport.height - viewport.offsetTop);
-    const right = Math.max(0, root.clientWidth - viewport.width - viewport.offsetLeft);
-    button.style.setProperty('--wa-viewport-bottom', Math.round(bottom) + 'px');
-    button.style.setProperty('--wa-viewport-right', Math.round(right) + 'px');
-  }
-
-  function schedulePositionUpdate() {
-    if (!frame) frame = requestAnimationFrame(updatePosition);
-  }
-
-  viewport.addEventListener('resize', schedulePositionUpdate);
-  viewport.addEventListener('scroll', schedulePositionUpdate);
-  window.addEventListener('resize', schedulePositionUpdate);
-  window.addEventListener('pageshow', schedulePositionUpdate);
-  updatePosition();
-}
-
-pinWhatsAppToVisibleViewport();
-
-function initHeroSlides() {
-  const hero = document.querySelector('.hero');
-  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-  let visible = true;
-
-  function sync() {
-    hero.toggleAttribute('data-sliding', visible && !document.hidden && !reducedMotion.matches);
-  }
-
-  document.addEventListener('visibilitychange', sync);
-  reducedMotion.addEventListener('change', sync);
-
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(([entry]) => {
-      visible = entry.isIntersecting;
-      sync();
-    }).observe(hero);
-  }
-  sync();
-}
-
-initHeroSlides();
-</script>
+  <script type="module" src="scripts/app.js"></script>
 </body>
 </html>
