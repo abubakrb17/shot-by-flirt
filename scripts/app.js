@@ -5,6 +5,8 @@
 
 import { initHeroStage } from './hero-stage.js';
 
+const BEHOLD_FEED_URL = ''; // Paste Behold.so JSON feed URL here to render live @shot_by_flirt posts
+
 const PORTFOLIO_ITEMS = [
   {
     thumb: 'portrait1-480.webp',
@@ -18,9 +20,9 @@ const PORTFOLIO_ITEMS = [
     thumb: 'portrait2-480.webp',
     medium: 'portrait2-960.webp',
     full: 'portrait2.jpg',
-    title: 'STUDIO MILESTONE',
+    title: 'GRADUATION MILESTONE',
     optics: '50MM · ƒ/2.0',
-    alt: 'Studio graduation portrait with floral bouquet by FlirtCity Photography',
+    alt: 'Graduation portrait with floral bouquet by FlirtCity Photography',
   },
   {
     thumb: 'portrait3-480.webp',
@@ -42,7 +44,7 @@ const PORTFOLIO_ITEMS = [
     thumb: 'portrait5-480.webp',
     medium: 'portrait5-960.webp',
     full: 'portrait5.jpg',
-    title: 'WARM ATELIER',
+    title: 'GOLDEN SUITE',
     optics: '50MM · ƒ/1.8',
     alt: 'Intimate architectural portrait in warm wood suite by FlirtCity Photography',
   },
@@ -569,7 +571,9 @@ function initPortfolio(openLightbox) {
     activeIndex = nearest;
     const item = PORTFOLIO_ITEMS[activeIndex];
     if (runwayCount) runwayCount.textContent = `${pad2(activeIndex + 1)} / ${pad2(PORTFOLIO_ITEMS.length)}`;
-    if (runwayCaption) runwayCaption.textContent = `${item.title} · ${item.optics}`;
+    if (runwayCaption) {
+      runwayCaption.textContent = isNarrow ? item.title : `${item.title} · ${item.optics}`;
+    }
     prevBtn?.setAttribute('aria-disabled', String(activeIndex === 0));
     nextBtn?.setAttribute('aria-disabled', String(activeIndex === lastIndex));
 
@@ -756,6 +760,10 @@ function initPortfolio(openLightbox) {
   window.addEventListener('resize', () => {
     const sp = computeScrollProgress();
     if (sp !== null) lastScrollProgress = sp;
+    if (activeIndex >= 0 && runwayCaption) {
+      const item = PORTFOLIO_ITEMS[activeIndex];
+      runwayCaption.textContent = window.innerWidth <= 820 ? item.title : `${item.title} · ${item.optics}`;
+    }
     paint(smoothPos);
   });
 
@@ -767,12 +775,12 @@ function initPortfolio(openLightbox) {
 }
 
 /* ==========================================================================
-   03 · UNIFIED INTERACTIVE SESSIONS & PACKAGES STUDIO
+   03 · UNIFIED INTERACTIVE SESSIONS & PACKAGES
    Desktop: Split selector + sticky live dossier
    Mobile (<= 820px): Segmented pill tab bar + single swipeable live glass card
    ========================================================================== */
 
-function initPackagesStudio(onSelectPackage) {
+function initPackages(onSelectPackage) {
   const cards = [...document.querySelectorAll('.tier-card')];
   const tabs = [...document.querySelectorAll('[data-tier-tab]')];
   const dossier = document.getElementById('package-dossier');
@@ -1084,13 +1092,14 @@ function initReviewsDeck() {
 }
 
 /* ==========================================================================
-   05 · PRECISION BOOKING STUDIO (ASIA/NICOSIA DATE + WHATSAPP HANDOFF)
+   05 · PRECISION BOOKING & MOBILE COVERAGE (CYPRUS DATE + WHATSAPP HANDOFF)
    ========================================================================== */
 
 function initBookingForm() {
   const form = document.getElementById('booking-form');
   const serviceSelect = document.getElementById('inp-service');
   const nameInput = document.getElementById('inp-first');
+  const locationInput = document.getElementById('inp-location');
   const dateInput = document.getElementById('inp-date');
   const timeSelect = document.getElementById('inp-time');
   const summaryBox = document.getElementById('console-summary');
@@ -1103,16 +1112,16 @@ function initBookingForm() {
     return { selectPackage: () => {} };
   }
 
-  const dateInLefkosa = new Intl.DateTimeFormat('en-CA', {
+  const dateInCyprus = new Intl.DateTimeFormat('en-CA', {
     timeZone: 'Asia/Nicosia',
     year: 'numeric',
     month: '2-digit',
     day: '2-digit',
   });
 
-  function todayInLefkosa() {
+  function todayInCyprus() {
     const parts = Object.fromEntries(
-      dateInLefkosa.formatToParts(new Date()).map(({ type, value }) => [type, value])
+      dateInCyprus.formatToParts(new Date()).map(({ type, value }) => [type, value])
     );
     return `${parts.year}-${parts.month}-${parts.day}`;
   }
@@ -1130,16 +1139,17 @@ function initBookingForm() {
   function syncLiveBrief() {
     if (!summaryText || !summaryBox) return;
     const pkg = serviceSelect.value;
+    const loc = locationInput?.value.trim() || '';
     const dateStr = formatDisplayDate(dateInput.value);
     const timeStr = timeSelect?.value || '';
-    const parts = [pkg, dateStr, timeStr ? `${timeStr} (Lefkoşa)` : ''].filter(Boolean);
+    const parts = [pkg, loc, dateStr, timeStr].filter(Boolean);
 
     if (!parts.length) {
-      summaryText.textContent = 'Select a session, date & time to prepare your WhatsApp brief';
+      summaryText.textContent = 'Select a session, location, date & time to prepare your WhatsApp brief';
       summaryBox.classList.remove('is-ready');
     } else {
       summaryText.textContent = parts.join(' · ');
-      summaryBox.classList.toggle('is-ready', Boolean(pkg && dateStr && timeStr));
+      summaryBox.classList.toggle('is-ready', Boolean(pkg && loc && dateStr && timeStr));
     }
   }
 
@@ -1151,9 +1161,9 @@ function initBookingForm() {
     syncLiveBrief();
   }
 
-  dateInput.min = todayInLefkosa();
+  dateInput.min = todayInCyprus();
   dateInput.addEventListener('focus', () => {
-    dateInput.min = todayInLefkosa();
+    dateInput.min = todayInCyprus();
   });
 
   pills.forEach((pill) => {
@@ -1164,6 +1174,7 @@ function initBookingForm() {
   });
 
   serviceSelect.addEventListener('change', syncPillsWithSelect);
+  locationInput?.addEventListener('input', syncLiveBrief);
   dateInput.addEventListener('change', syncLiveBrief);
   timeSelect?.addEventListener('change', syncLiveBrief);
 
@@ -1201,14 +1212,21 @@ function initBookingForm() {
       return;
     }
 
-    dateInput.min = todayInLefkosa();
+    const location = String(fields.get('location') || '').trim();
+    if (!location) {
+      if (statusEl) statusEl.textContent = 'Enter your shoot location / city to continue.';
+      locationInput?.focus();
+      return;
+    }
+
+    dateInput.min = todayInCyprus();
     if (!form.reportValidity()) return;
 
     const rawDate = String(fields.get('date') || '');
     const formattedDate = formatDisplayDate(rawDate);
     const notes = String(fields.get('notes') || '').trim();
 
-    // Exact WhatsApp pre-filled booking handoff message format
+    // WhatsApp pre-filled booking handoff message
     const text = [
       'Hi love 💕 thank you for reaching out!',
       'We offer luxury photoshoot sessions tailored to make you feel confident and beautiful ✨',
@@ -1216,8 +1234,9 @@ function initBookingForm() {
       'Booking details:',
       '👤 Name: ' + name,
       '🎯 Session: ' + fields.get('session'),
+      '📍 Location: ' + location,
       '📅 Date: ' + formattedDate,
-      '⏰ Time: ' + fields.get('time') + ' (Lefkoşa)',
+      '⏰ Time: ' + fields.get('time'),
       ...(notes ? ['', '💬 Notes: ' + notes] : []),
       '',
       "I'll send you the full package details 💌",
@@ -1235,6 +1254,117 @@ function initBookingForm() {
 
   syncPillsWithSelect();
   return { selectPackage };
+}
+
+/* ==========================================================================
+   06 · LIVE INSTAGRAM FEED (@SHOT_BY_FLIRT VIA BEHOLD JSON OR <BEHOLD-WIDGET>)
+   ========================================================================== */
+
+function safeHttpUrl(raw) {
+  if (typeof raw !== 'string' || !raw.trim()) return null;
+  try {
+    const u = new URL(raw, document.baseURI);
+    return u.protocol === 'https:' || u.protocol === 'http:' ? u.href : null;
+  } catch {
+    return null;
+  }
+}
+
+function createMediaBadge(mediaType) {
+  if (mediaType !== 'VIDEO' && mediaType !== 'CAROUSEL_ALBUM') return null;
+  const badge = document.createElement('span');
+  badge.className = 'ig-tile__badge';
+  badge.setAttribute('aria-label', mediaType === 'VIDEO' ? 'Reel or video' : 'Carousel post');
+
+  if (mediaType === 'VIDEO') {
+    badge.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l10.5-6.5L8 5.5z"/></svg>';
+  } else {
+    badge.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="7" width="12" height="12" rx="2"/><path d="M9 4h10a2 2 0 012 2v10"/></svg>';
+  }
+  return badge;
+}
+
+async function initInstagramFeed() {
+  const container = document.getElementById('ig-live-grid');
+  const fallback = document.getElementById('ig-fallback');
+  if (!container) return;
+
+  // Support dropping in a <behold-widget> embed directly inside #ig-live-grid
+  if (container.querySelector('behold-widget')) {
+    if (fallback) fallback.hidden = true;
+    return;
+  }
+
+  const feedUrl = typeof BEHOLD_FEED_URL === 'string' ? BEHOLD_FEED_URL.trim() : '';
+  if (!feedUrl) return;
+
+  try {
+    const res = await fetch(feedUrl, { headers: { Accept: 'application/json' } });
+    if (!res.ok) return;
+    const payload = await res.json();
+    const rawPosts = Array.isArray(payload)
+      ? payload
+      : (Array.isArray(payload?.posts) ? payload.posts : []);
+
+    const validPosts = rawPosts
+      .map((post) => {
+        const mediaType = String(post?.mediaType || 'IMAGE').toUpperCase();
+        const imgSrc = safeHttpUrl(
+          mediaType === 'VIDEO'
+            ? (post?.thumbnailUrl || post?.sizes?.medium?.mediaUrl || post?.mediaUrl)
+            : (post?.sizes?.medium?.mediaUrl || post?.thumbnailUrl || post?.mediaUrl)
+        );
+        const permalink = safeHttpUrl(post?.permalink) || 'https://instagram.com/shot_by_flirt';
+        const caption = String(post?.prunedCaption || post?.caption || '').trim();
+        return imgSrc ? { imgSrc, permalink, mediaType, caption } : null;
+      })
+      .filter(Boolean);
+
+    if (!validPosts.length) return;
+
+    const count = validPosts.length >= 9 ? 9 : Math.min(6, validPosts.length);
+    const grid = document.createElement('div');
+    grid.className = 'ig-grid';
+
+    validPosts.slice(0, count).forEach((post, idx) => {
+      const link = document.createElement('a');
+      link.className = 'ig-tile';
+      link.href = post.permalink;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      link.setAttribute('data-cursor-hover', 'IG ↗');
+      link.setAttribute(
+        'aria-label',
+        post.caption ? `Instagram post: ${post.caption.slice(0, 90)}` : `View @shot_by_flirt Instagram post ${idx + 1}`
+      );
+
+      const img = document.createElement('img');
+      img.src = post.imgSrc;
+      img.alt = post.caption ? post.caption.slice(0, 120) : `@shot_by_flirt Instagram post ${idx + 1}`;
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      link.append(img);
+
+      const badge = createMediaBadge(post.mediaType);
+      if (badge) link.append(badge);
+
+      if (post.caption) {
+        const capWrap = document.createElement('span');
+        capWrap.className = 'ig-tile__caption';
+        const capText = document.createElement('span');
+        capText.textContent = post.caption;
+        capWrap.append(capText);
+        link.append(capWrap);
+      }
+
+      grid.append(link);
+    });
+
+    if (fallback) fallback.hidden = true;
+    container.append(grid);
+  } catch {
+    // Keep sleek profile fallback cleanly visible on network or CORS errors
+  }
 }
 
 /* ==========================================================================
@@ -1357,8 +1487,9 @@ function boot() {
   });
   initPortfolio((index) => lightbox.open(index));
   const booking = initBookingForm();
-  initPackagesStudio((pkg, scroll) => booking.selectPackage(pkg, scroll));
+  initPackages((pkg, scroll) => booking.selectPackage(pkg, scroll));
   initReviewsDeck();
+  initInstagramFeed();
   pinWhatsAppToVisibleViewport();
   initScrollReveal();
 }

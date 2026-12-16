@@ -1418,7 +1418,15 @@ button {
   min-width: 0;
 }
 
+.runway-hud__meta .mono-tag,
+.runway-hud__meta .hud-sep {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
 .runway-hud__title {
+  flex: 1 1 auto;
+  min-width: 0;
   font-family: var(--font-mono);
   font-size: 0.72rem;
   letter-spacing: 0.14em;
@@ -1574,7 +1582,7 @@ button {
 }
 
 /* ==========================================================================
-   03 · UNIFIED INTERACTIVE SESSIONS & PACKAGES STUDIO
+   03 · UNIFIED INTERACTIVE SESSIONS & PACKAGES
    ========================================================================== */
 
 /* Mobile-only segmented pill bar (shown <= 820px directly above single live card) */
@@ -2088,7 +2096,7 @@ button {
 }
 
 /* ==========================================================================
-   05 · PRECISION BOOKING STUDIO
+   05 · PRECISION BOOKING & MOBILE COVERAGE
    ========================================================================== */
 
 .booking-layout {
@@ -2129,7 +2137,7 @@ button {
   line-height: 1.52;
 }
 
-.studio-contacts {
+.contact-list {
   margin-top: 28px;
   display: grid;
   gap: 10px;
@@ -2145,6 +2153,18 @@ button {
   border: 1px solid var(--border);
   background: var(--glass);
   transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.contact-row--coverage {
+  grid-template-columns: 132px minmax(0, 1fr);
+  align-items: start;
+}
+
+.contact-row__stack {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
 }
 
 a.contact-row:hover {
@@ -2167,8 +2187,14 @@ a.contact-row:hover {
   overflow-wrap: anywhere;
 }
 
-.contact-row__arrow,
-.contact-row__coord {
+.contact-row__sub {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  color: var(--silver);
+}
+
+.contact-row__arrow {
   font-family: var(--font-mono);
   font-size: 0.72rem;
   color: var(--silver);
@@ -2392,24 +2418,73 @@ a.contact-row:hover .contact-row__arrow {
 }
 
 /* ==========================================================================
-   06 · DARKROOM INSTAGRAM SHOWCASE & FOOTER
+   06 · LIVE INSTAGRAM PROFILE & 3-COLUMN FEED (@SHOT_BY_FLIRT)
    ========================================================================== */
 
-.ig-showcase {
-  display: grid;
-  grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.12fr);
-  align-items: center;
-  gap: clamp(28px, 5vw, 64px);
-  padding: clamp(28px, 4.5vw, 56px);
+.ig-panel {
   border-radius: var(--radius-lg);
+  overflow: hidden;
 }
 
-.ig-showcase__copy .section-lead {
-  margin-top: 16px;
+.ig-profile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 24px;
+  flex-wrap: wrap;
+  padding: clamp(20px, 3vw, 32px);
+  border-bottom: 1px solid var(--border);
+  background: rgba(12, 12, 16, 0.56);
 }
 
-.ig-showcase__actions {
-  margin-top: 28px;
+.ig-profile__identity {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.ig-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  padding: 2px;
+  background: linear-gradient(135deg, var(--accent) 0%, rgba(244, 241, 236, 0.35) 100%);
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+}
+
+.ig-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #000;
+  border: 2px solid var(--bg);
+}
+
+.ig-profile__text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.ig-profile__handle {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.1rem, 1.8vw, 1.38rem);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--bone);
+}
+
+.ig-profile__bio {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: var(--silver);
 }
 
 .ig-icon {
@@ -2418,47 +2493,129 @@ a.contact-row:hover .contact-row__arrow {
   flex-shrink: 0;
 }
 
-.ig-strip {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 10px;
+.ig-live-grid {
+  padding: clamp(16px, 2.5vw, 28px);
 }
 
-.ig-strip__frame {
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-  padding: 7px;
+.ig-live-grid behold-widget {
+  display: block;
+  width: 100%;
+}
+
+/* Authentic 3-column square (1:1) Instagram feed grid */
+.ig-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(6px, 1.2vw, 14px);
+}
+
+.ig-tile {
+  position: relative;
+  display: block;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
   border-radius: var(--radius-sm);
   border: 1px solid var(--border);
-  background: rgba(6, 6, 8, 0.76);
-  transition: transform 0.45s var(--ease-optical), border-color 0.3s ease;
+  background: #0d0d12;
+  transition: border-color 0.25s ease;
 }
 
-.ig-strip:hover .ig-strip__frame:nth-child(odd) {
-  transform: translateY(-4px);
-}
-
-.ig-strip:hover .ig-strip__frame:nth-child(even) {
-  transform: translateY(4px);
-}
-
-.ig-strip:hover .ig-strip__frame {
-  border-color: var(--border-strong);
-}
-
-.ig-strip__frame img {
+.ig-tile img {
   width: 100%;
-  aspect-ratio: 3 / 4;
+  height: 100%;
   object-fit: cover;
-  object-position: center 20%;
-  border-radius: 3px;
+  transition: transform 0.6s var(--ease-optical);
 }
 
-.ig-strip__code {
-  font-family: var(--font-mono);
-  font-size: 0.6rem;
-  letter-spacing: 0.14em;
+.ig-tile__badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(6, 6, 8, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: var(--bone);
+  backdrop-filter: blur(8px);
+}
+
+.ig-tile__badge svg {
+  width: 13px;
+  height: 13px;
+}
+
+.ig-tile__caption {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 14px;
+  background: linear-gradient(180deg, transparent 42%, rgba(6, 6, 8, 0.88) 100%);
+  color: var(--bone);
+  font-size: 0.78rem;
+  line-height: 1.4;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.ig-tile__caption span {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .ig-tile:hover {
+    border-color: var(--accent-border);
+  }
+
+  .ig-tile:hover img {
+    transform: scale(1.045);
+  }
+
+  .ig-tile:hover .ig-tile__caption {
+    opacity: 1;
+  }
+}
+
+/* Minimal profile fallback when BEHOLD_FEED_URL is empty or unavailable */
+.ig-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px 32px;
+  padding: clamp(22px, 3.4vw, 38px);
+  border-radius: var(--radius-md);
+  border: 1px dashed rgba(255, 255, 255, 0.14);
+  background: radial-gradient(circle at 18% 50%, rgba(255, 51, 102, 0.06), rgba(6, 6, 8, 0.52) 64%);
+}
+
+.ig-fallback[hidden] {
+  display: none;
+}
+
+.ig-fallback__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 52ch;
+}
+
+.ig-fallback__title {
+  font-family: var(--font-editorial);
+  font-size: clamp(1.38rem, 2.3vw, 1.92rem);
+  line-height: 1.24;
+  color: var(--bone);
+}
+
+.ig-fallback__sub {
+  font-size: 0.9rem;
+  line-height: 1.55;
   color: var(--silver);
 }
 
@@ -2684,12 +2841,6 @@ a.contact-row:hover .contact-row__arrow {
 /* ==========================================================================
    RESPONSIVE ARCHITECTURE
    ========================================================================== */
-
-@media (max-width: 1080px) {
-  .ig-showcase {
-    grid-template-columns: 1fr;
-  }
-}
 
 @media (max-width: 960px) {
   .packages-studio,
@@ -2932,9 +3083,28 @@ a.contact-row:hover .contact-row__arrow {
   }
 
   .runway-hud {
-    grid-template-columns: 1fr auto;
-    gap: 10px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px;
     padding: 10px 12px;
+  }
+
+  .runway-hud__meta {
+    gap: 6px;
+  }
+
+  .runway-hud__meta .mono-tag {
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+  }
+
+  .runway-hud__title {
+    font-size: 0.66rem;
+    letter-spacing: 0.08em;
+  }
+
+  .runway-hud__controls {
+    gap: 6px;
+    flex-shrink: 0;
   }
 
   .runway-hud .icon-btn {
@@ -2942,9 +3112,18 @@ a.contact-row:hover .contact-row__arrow {
     height: 44px;
   }
 
-  .runway-hud .btn--xs {
+  .runway-hud .btn--xs.runway-inspect-btn {
+    width: 44px;
+    min-width: 44px;
     min-height: 44px;
-    padding: 8px 14px;
+    padding: 0;
+    border-color: var(--accent-border);
+    color: var(--accent);
+    font-size: 1rem;
+  }
+
+  .runway-inspect-btn__label {
+    display: none;
   }
 
   .runway-progress {
@@ -3121,8 +3300,34 @@ a.contact-row:hover .contact-row__arrow {
   }
 
   /* ── 06 · INSTAGRAM, FOOTER & LIGHTBOX ── */
-  .ig-strip {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .ig-profile {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    padding: 18px;
+  }
+
+  .ig-avatar {
+    width: 50px;
+    height: 50px;
+  }
+
+  .ig-follow-btn,
+  .ig-fallback__cta {
+    width: 100%;
+    min-height: 46px;
+  }
+
+  .ig-live-grid {
+    padding: 12px;
+  }
+
+  .ig-grid {
+    gap: 6px;
+  }
+
+  .ig-fallback {
+    padding: 20px 18px;
   }
 
   .footer-links {
